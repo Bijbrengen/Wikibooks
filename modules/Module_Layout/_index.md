@@ -1,20 +1,18 @@
 # Module:Layout
 
-Lokale mirror van Wikibooks-pagina's met prefix: Module:Layout
+Opgehaald: 2026-11-29T05:11:49.338730+00:00
 
-Opgehaald: 2026-04-24T07:58:43.5412120Z
-
-## Pagina's
+## Pagina’s
 
 - [Module:Layout](_module.lua)
 - [Module:Layout/doc](doc.wiki)
 - [Module:Layout/Production/Configuration](Production/Configuration.lua)
 - [Module:Layout/Production/Configuration/doc](Production/Configuration/doc.wiki)
 - [Module:Layout/Dev](Dev.lua)
-- [Module:Layout/Book series](Book series.lua)
+- [Module:Layout/Book series](Book%20series.lua)
 - [Module:Layout/Production/Configuration/Testframe](Production/Configuration/Testframe.lua)
-- [Module:Layout/Production/Configuration/Location](Production/Configuration/Location.lua)
-- [Module:Layout/Production/Configuration/Location/doc](Production/Configuration/Location/doc.wiki)
+- [Module:Layout/Production/Configuration/Location](Production/Configuration/Location.lua) — niet aangetroffen op Wikibooks
+- [Module:Layout/Production/Configuration/Location/doc](Production/Configuration/Location/doc.wiki) — niet aangetroffen op Wikibooks
 - [Module:Layout/Production/Configuration/Style](Production/Configuration/Style.lua)
 - [Module:Layout/Production/Configuration/Style/doc](Production/Configuration/Style/doc.wiki)
 - [Module:Layout/Production/Interface](Production/Interface.lua)
@@ -177,26 +175,26 @@ Opgehaald: 2026-04-24T07:58:43.5412120Z
 - [Module:Layout/Production/Test/System/doc](Production/Test/System/doc.wiki)
 - [Module:Layout/Production/Test/Testcases/Ten](Production/Test/Testcases/Ten.lua)
 - [Module:Layout/Production/Test/Testcases/Ten/doc](Production/Test/Testcases/Ten/doc.wiki)
-- [Module:Layout/Production/Test/Testcases/Corrupted Headings](Production/Test/Testcases/Corrupted Headings.lua)
-- [Module:Layout/Production/Test/Testcases/Corrupted Headings/doc](Production/Test/Testcases/Corrupted Headings/doc.wiki)
-- [Module:Layout/Production/Test/Testcases/Empty Page](Production/Test/Testcases/Empty Page.lua)
-- [Module:Layout/Production/Test/Testcases/Empty Page/doc](Production/Test/Testcases/Empty Page/doc.wiki)
+- [Module:Layout/Production/Test/Testcases/Corrupted Headings](Production/Test/Testcases/Corrupted%20Headings.lua)
+- [Module:Layout/Production/Test/Testcases/Corrupted Headings/doc](Production/Test/Testcases/Corrupted%20Headings/doc.wiki)
+- [Module:Layout/Production/Test/Testcases/Empty Page](Production/Test/Testcases/Empty%20Page.lua)
+- [Module:Layout/Production/Test/Testcases/Empty Page/doc](Production/Test/Testcases/Empty%20Page/doc.wiki)
 - [Module:Layout/Production/Test/Testcases/Four](Production/Test/Testcases/Four.lua)
 - [Module:Layout/Production/Test/Testcases/Four/doc](Production/Test/Testcases/Four/doc.wiki)
 - [Module:Layout/Production/Test/Testcases/One](Production/Test/Testcases/One.lua)
 - [Module:Layout/Production/Test/Testcases/One/doc](Production/Test/Testcases/One/doc.wiki)
-- [Module:Layout/Production/Test/Testcases/Only Text](Production/Test/Testcases/Only Text.lua)
-- [Module:Layout/Production/Test/Testcases/Only Text/doc](Production/Test/Testcases/Only Text/doc.wiki)
+- [Module:Layout/Production/Test/Testcases/Only Text](Production/Test/Testcases/Only%20Text.lua)
+- [Module:Layout/Production/Test/Testcases/Only Text/doc](Production/Test/Testcases/Only%20Text/doc.wiki)
 - [Module:Layout/Production/Test/Testcases/Other](Production/Test/Testcases/Other.lua)
 - [Module:Layout/Production/Test/Testcases/Other/doc](Production/Test/Testcases/Other/doc.wiki)
 - [Module:Layout/Production/Test/Testcases/Empty](Production/Test/Testcases/Empty.lua)
 - [Module:Layout/Production/Test/Testcases/Empty/doc](Production/Test/Testcases/Empty/doc.wiki)
-- [Module:Layout/Production/Test/Testcases/Extract Parameter Multiple Parameters](Production/Test/Testcases/Extract Parameter Multiple Parameters.lua)
-- [Module:Layout/Production/Test/Testcases/Extract Parameter Multiple Parameters/doc](Production/Test/Testcases/Extract Parameter Multiple Parameters/doc.wiki)
-- [Module:Layout/Production/Test/Testcases/Extract Parameter Present](Production/Test/Testcases/Extract Parameter Present.lua)
-- [Module:Layout/Production/Test/Testcases/Extract Parameter Present/doc](Production/Test/Testcases/Extract Parameter Present/doc.wiki)
-- [Module:Layout/Production/Test/Testcases/Extract Parameter Two Hits](Production/Test/Testcases/Extract Parameter Two Hits.lua)
-- [Module:Layout/Production/Test/Testcases/Extract Parameter Two Hits/doc](Production/Test/Testcases/Extract Parameter Two Hits/doc.wiki)
+- [Module:Layout/Production/Test/Testcases/Extract Parameter Multiple Parameters](Production/Test/Testcases/Extract%20Parameter%20Multiple%20Parameters.lua)
+- [Module:Layout/Production/Test/Testcases/Extract Parameter Multiple Parameters/doc](Production/Test/Testcases/Extract%20Parameter%20Multiple%20Parameters/doc.wiki)
+- [Module:Layout/Production/Test/Testcases/Extract Parameter Present](Production/Test/Testcases/Extract%20Parameter%20Present.lua)
+- [Module:Layout/Production/Test/Testcases/Extract Parameter Present/doc](Production/Test/Testcases/Extract%20Parameter%20Present/doc.wiki)
+- [Module:Layout/Production/Test/Testcases/Extract Parameter Two Hits](Production/Test/Testcases/Extract%20Parameter%20Two%20Hits.lua)
+- [Module:Layout/Production/Test/Testcases/Extract Parameter Two Hits/doc](Production/Test/Testcases/Extract%20Parameter%20Two%20Hits/doc.wiki)
 - [Module:Layout/Production/View/Age](Production/View/Age.lua)
 - [Module:Layout/Production/View/Age/doc](Production/View/Age/doc.wiki)
 - [Module:Layout/Production/Test/Text](Production/Test/Text.lua)
@@ -256,3 +254,12 @@ Opgehaald: 2026-04-24T07:58:43.5412120Z
 - [Module:Layout/Stage/Configuration](Stage/Configuration.lua)
 - [Module:Layout/Stage/doc](Stage/doc.wiki)
 - [Module:Layout/Sandbox/Configuration](Sandbox/Configuration.lua)
+- [Module:Layout/Production/Language/En/doc](Production/Language/En/doc.wiki)
+- [Module:Layout/Production/Test/Flight/doc](Production/Test/Flight/doc.wiki)
+- [Module:Layout/Production/Test/Calculator](Production/Test/Calculator.lua)
+- [Module:Layout/Production/Test/Calculator/doc](Production/Test/Calculator/doc.wiki)
+- [Module:Layout/Production/Test/Flight](Production/Test/Flight.lua)
+- [Module:Layout/Production/Test/Frisk](Production/Test/Frisk.lua)
+- [Module:Layout/Production/Test/Frisk/doc](Production/Test/Frisk/doc.wiki)
+- [Module:Layout/Production/Test/Markup](Production/Test/Markup.lua)
+- [Module:Layout/Production/Test/Markup/doc](Production/Test/Markup/doc.wiki)

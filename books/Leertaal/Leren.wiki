@@ -15,7 +15,6 @@ Een regelbibliotheek kan expliciet geformuleerde verwachtingen bewaren. Zij kan 
 == Menselijk leren ==
 De lerende kan een beschrijving gebruiken om [[Leren leren|het eigen leren]] te begrijpen en bij te sturen. Metacognitie betreft onder meer beseffen, reflecteren en reguleren. Een nauwkeuriger beschrijving kan dit ondersteunen, maar is geen bewijs dat een bepaalde bekwaamheid duurzaam is ontstaan. Zie [[Leertaal/Leren#Leeractie|leeracties]] en [[Leertaal/Toepassing#Leerproces|leerprocessen]].
 
-
 == Leeractie ==
 Een '''leeractie''' benoemt wat een lerende doet om te verwerken, begrijpen, oefenen, veranderen of het eigen leren te sturen. Een wereldhandeling, zoals inkopen of een brug bouwen, kan meerdere leeracties bevatten. De indeling hieronder is een mogelijk vocabulaire voor een [[Leertaal/Inleiding#Architectuur|leertaal]]. De betekenissen en niveauverhoudingen zijn modelaannamen, geen universele classificatie van alle leren.
 

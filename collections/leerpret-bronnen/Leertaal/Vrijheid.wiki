@@ -18,7 +18,6 @@ Een [[Leertaal/Leerbox|leerbox]] biedt middelen, ruimte en herkenbare mogelijkhe
 == Inhoudelijke regels ==
 Een regelbibliotheek kan helpen passende mogelijkheden te vinden. De aanname dat meer vrijheid tot een betere afstemming en leerimpact leidt, moet per situatie worden onderzocht. Techniek ondersteunt het kiezen; zij neemt de persoonlijke keuze niet ongemerkt over.
 
-
 == Leercontext ==
 Een '''leercontext''' is de betekenisvolle situatie waarin een leeractie plaatsvindt. Naast de fysieke of digitale omgeving horen ook relaties, rollen, middelen en afspraken erbij. Een context kan uitnodigen tot leren zonder de reactie van de lerende voor te schrijven.
 

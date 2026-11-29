@@ -1,5 +1,5 @@
 {{Opmaak}}
-De mission is een 3d leergame waarin de spelers een missie kiezen die door de game wordt vertaald in [[Leren leren/Doel|leerdoelen]] en leeractiviteiten die naar die leerdoelen leiden.
+De mission is een 3d leergame waarin de spelers een missie kiezen die door de game wordt vertaald in [[Leren leren/Opbrengst|leerdoelen]] en leeractiviteiten die naar die leerdoelen leiden.
 
 == Keuze ==
 === Avatar ===
@@ -11,8 +11,7 @@ In de mission kiezen we een bepaalde plek die we willen bereiken om deze verande
 == Activiteiten ==
 De avatar doet een rondje mens op een bepaalde plek. Om die plek te bereiken zal hij activiteiten gaan uitvoeren. Hij zal ervaringen opdoen en daarvan leren.
 
-Het opdelen van een missie in activiteiten die van tussenstation naar tussenstation tot eindbestemming leiden, is een ingrediënt die we regelmatig in games aantreffen. Als je dit in teamverband doet dan heeft het de werking van een [[w:Scrum_(softwareontwikkelmethode)|scrum task board]] die in de ICT maar ook in het onderwijs (eduscrum) wordt ingezet om activiteiten te visualiseren, te ordenen en te plannen.
-
+Het opdelen van een missie in activiteiten die van tussenstation naar tussenstation tot eindbestemming leiden, is een ingrediënt die we regelmatig in games aantreffen. Als je dit in teamverband doet dan heeft het de werking van een {{Wp|Scrum_(softwareontwikkelmethode)|scrum task board}} die in de ICT maar ook in het onderwijs (eduscrum) wordt ingezet om activiteiten te visualiseren, te ordenen en te plannen.
 
 == Differentiatie ==
 Hoewel mission games horen bij een speler met een reproductieve leerstijl, is dat natuurlijk niet het geval als je vrij helemaal zelf een eigen missie verzint. Dan is er sprake van een productieve leerstijl, een ondernemend persoon die vooraf zijn eigen missie bepaald. Een toepassingsgerichte leerder zal al doende ontdekken waar hij of zij naar toe gaat en een onderzoekende of ontdekkende leerder zal door reflectie achteraf kunnen vaststellen welke missie het beste past.

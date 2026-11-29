@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Onderwijsarchitect",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Onderwijsarchitect",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 11,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 26682,
       "contentmodel": "wikitext",
-      "revid": 424684,
-      "parentid": 424117,
-      "timestamp": "2026-04-27T13:12:20Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "d2be36b742bfbb248bd81882c89b7f71d73d9db0",
-      "bytes": 1172
+      "revid": 433307,
+      "parentid": 424684,
+      "timestamp": "2026-11-19T13:19:00Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "72a8ea68c8c8b8a1fc08c15ea8222b468ebefcc7",
+      "bytes": 1196
     },
     {
       "title": "Onderwijsarchitect/Anekdotes",
@@ -36,26 +36,26 @@
       "file": "Doel.wiki",
       "pageid": 26751,
       "contentmodel": "wikitext",
-      "revid": 428383,
-      "parentid": 424507,
-      "timestamp": "2026-05-21T14:15:59Z",
+      "revid": 434278,
+      "parentid": 428383,
+      "timestamp": "2026-11-28T23:28:50Z",
       "user": "Erik Baas",
-      "comment": "lf",
-      "sha1": "9739bf39f4b9045575df78ecaef52654997b40a1",
-      "bytes": 24971
+      "comment": "",
+      "sha1": "9e4052e2de80a66a814b622bf6ef82fbef669553",
+      "bytes": 24974
     },
     {
       "title": "Onderwijsarchitect/Inleiding",
       "file": "Inleiding.wiki",
       "pageid": 26715,
       "contentmodel": "wikitext",
-      "revid": 431702,
-      "parentid": 424508,
-      "timestamp": "2026-11-01T14:08:28Z",
-      "user": "Erik Baas",
-      "comment": "-ref: geeft foutmelding op [[Categorie:Wikibooks:Pagina's met referentiefouten]]",
-      "sha1": "92d2ea9cbbf1b6dd911f51cbb239b9671fd68d73",
-      "bytes": 20546
+      "revid": 434307,
+      "parentid": 431702,
+      "timestamp": "2026-11-29T05:47:21Z",
+      "user": "BeeBringer",
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "2245dfbeade4bbc4e56004dbb5d94233de0216b6",
+      "bytes": 20913
     },
     {
       "title": "Onderwijsarchitect/Opbrengst",
@@ -114,13 +114,13 @@
       "file": "Visie.wiki",
       "pageid": 26749,
       "contentmodel": "wikitext",
-      "revid": 424514,
-      "parentid": 424294,
-      "timestamp": "2026-04-26T18:02:53Z",
-      "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "820b85b7661607ba68d81b3e412b4e7e65435504",
-      "bytes": 32277
+      "revid": 434254,
+      "parentid": 424514,
+      "timestamp": "2026-11-28T23:24:32Z",
+      "user": "Erik Baas",
+      "comment": "",
+      "sha1": "b129e7230a26fb794ae7c5ba838f86da1401d073",
+      "bytes": 32334
     },
     {
       "title": "Onderwijsarchitect/Voorbeelden",
@@ -140,13 +140,13 @@
       "file": "Werkwijze.wiki",
       "pageid": 26739,
       "contentmodel": "wikitext",
-      "revid": 424516,
-      "parentid": 424290,
-      "timestamp": "2026-04-26T18:03:04Z",
+      "revid": 434308,
+      "parentid": 434277,
+      "timestamp": "2026-11-29T05:47:28Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "074fee98ebc1f48694301e1b10ca5a1a6eb7365b",
-      "bytes": 40704
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "ad88e51ce697989a81267aeb507a21e788a338f2",
+      "bytes": 41107
     }
   ]
 }

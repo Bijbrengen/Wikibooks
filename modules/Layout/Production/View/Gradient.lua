@@ -8,6 +8,7 @@ function gradient.main( call )
 end
 
 function gradient.box( text, align, color, textcolor )
+    textcolor = textcolor or 'black'
     local gradient_box = mw.html.create('div');
     gradient_box:css('width', '100%');
     gradient_box:css( 'border-top', '20px solid' );
@@ -18,7 +19,8 @@ function gradient.box( text, align, color, textcolor )
         ['text-align']      = align,
         ['border-top']      = '20px solid linear-gradient(to bottom, transparent, ' .. color .. ')', 
         ['border-bottom']   = '20px solid linear-gradient(to top, transparent, ' .. color .. ')',
-        ['color']           = textcolor;
+        ['color']           = textcolor,
+        ['background-color'] = 'white',
         ['list-style-type'] = 'none'
     });
     inner_box:node(  text );

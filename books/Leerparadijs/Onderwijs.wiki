@@ -88,4 +88,9 @@ De ontwikkeling van de leerlingen werd nauwlettend gevolgd door middel van een d
 
 De zwaarte van de leerdoelen werd bepaald door het behalen van European Credit Transfer and Accumulation System (ECTS) punten, een Europese maat voor studiepunten zoals die in het hoger onderwijs wordt toegepast. Eén credit staat voor 28 studie-uren voor een gemiddelde vwo-leerling. De snelheid van de ontwikkeling van een leerling werd gemeten in ECTS per periode (13 weken). Dit systeem zorgde ervoor dat de voortgang van de leerling op een gestandaardiseerde manier kon worden gevolgd, wat bijdroeg aan de transparantie en de eerlijkheid van het leerproces. Het Leerparadijs richtte zich dus op het faciliteren van een leeromgeving waarin de leerling centraal stond. Het gebruik van projecten, digitale portfolio's, badges en ECTS punten zorgde voor een dynamische en gepersonaliseerde leeromgeving waarin leerlingen op hun eigen tempo en op hun eigen manier konden leren en groeien.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerparadijs ; https://www.bijbrengen.nl/leerparadijs/ ; Stichting Bijbrengen ; Projectpagina over het onderwijsconcept Leerparadijs.
+ | website ; Gepersonaliseerd leren ; https://www.onderwijskennis.nl/kennisbank/gepersonaliseerd-leren-regie-over-je-eigen-leren ; Onderwijskennis ; Uitleg over gepersonaliseerd en zelfregulerend leren.
+ | website ; Passend onderwijs ; https://www.rijksoverheid.nl/themas/onderwijs/passend-onderwijs/verantwoordelijkheid-scholen-passend-onderwijs ; Rijksoverheid ; Informatie over ondersteuning van leerlingen en verantwoordelijkheden van scholen.
+}}

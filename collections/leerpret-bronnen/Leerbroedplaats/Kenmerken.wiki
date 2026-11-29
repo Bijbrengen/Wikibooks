@@ -33,4 +33,8 @@ Het Leerpretpark sluit naadloos aan bij actuele beleidsdoelen:
 * Effectieve inzet van natuur en buitenruimte voor leerwinst
 Geen schoolplein, maar een inspirerende leeromgeving met de aantrekkingskracht van een pretpark.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerpretpark ; https://www.leerpretpark.nl/ ; Leerpretpark ; Projectwebsite over leeromgevingen, leerpret en de Leerpret Engine.
+ | website ; Onderzoeken en ontwerpen ; https://www.slo.nl/thema/meer/wetenschap/componenten/onderzoeken/ ; SLO ; Achtergrond over onderzoekend en ontwerpend leren in het onderwijs.
+}}

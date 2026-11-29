@@ -1,0 +1,114 @@
+[
+  {
+    "title": "Leerdoel",
+    "file": "books/Leerdoel/_module.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "ee4fcd881ef3da1bb4b533ebe5601942b19334398932b9adccc70514f25da0ce"
+  },
+  {
+    "title": "Leerdoel/Inleiding",
+    "file": "books/Leerdoel/Inleiding.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "52469d186fd2885b72138ad255afb9574c020c6ef9ea7749479fe1dee0f94523"
+  },
+  {
+    "title": "Leerdoel/Begrippen",
+    "file": "books/Leerdoel/Begrippen.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "6d4f423fe37a63107ee6f216562ce402964faba785418ba981fc9f3e7f9b3b90"
+  },
+  {
+    "title": "Leerdoel/Formuleren",
+    "file": "books/Leerdoel/Formuleren.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "0ee3da3ceeaf4c805dbe2b69da8f1e5d0f587d3379229b99a4cd3560e85c5fcd"
+  },
+  {
+    "title": "Leerdoel/Dimensies",
+    "file": "books/Leerdoel/Dimensies.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "c2e4f10ede6bd61d35fca8de89217bdabda86c6a51ac243fd569300c581c6bc0"
+  },
+  {
+    "title": "Leerdoel/Leerwegen",
+    "file": "books/Leerdoel/Leerwegen.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "e9d41ecb3616d4917c536c28f8abc89877a8c9a5274c98714bb60aedef1c4d81"
+  },
+  {
+    "title": "Leerdoel/Feedback en beoordeling",
+    "file": "books/Leerdoel/Feedback en beoordeling.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "5b10ba578046bc44d6c024c4bc61b1dded2001783b0b5eba97e6f6066ea1e212"
+  },
+  {
+    "title": "Leerdoel/Praktijk",
+    "file": "books/Leerdoel/Praktijk.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerdoel en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "b0fe8ebed1e72beb81345b39dacb84d6d537dafe368c762ac17c119603ee4ce2"
+  },
+  {
+    "title": "Leerstijl",
+    "file": "books/Leerstijl/_module.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "7f12bcb9bd6b6e63244c43c0bb9eb79cd316045c455d0757639c56ea81a2091c"
+  },
+  {
+    "title": "Leerstijl/Inleiding",
+    "file": "books/Leerstijl/Inleiding.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "ac6b4a124f2d3d270508e1b9d9f21c628857c60809143ac2b674eb08153a7418"
+  },
+  {
+    "title": "Leerstijl/Begrippen",
+    "file": "books/Leerstijl/Begrippen.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "344978d51d8c8176eefbf6acb112ef0d661c33f742583ea947ef0fc468938f06"
+  },
+  {
+    "title": "Leerstijl/Modellen",
+    "file": "books/Leerstijl/Modellen.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "13f1c1381c710bef167952d55f75b9dd10d28777f3a3bb73f2f9deafff86d70e"
+  },
+  {
+    "title": "Leerstijl/Leerstrategieën",
+    "file": "books/Leerstijl/Leerstrategieën.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "402a94412baa24753bc74b2e5f04739fe0c4ee28b52b51b3a82e1aed58867e1e"
+  },
+  {
+    "title": "Leerstijl/Leercontext",
+    "file": "books/Leerstijl/Leercontext.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "9c37597ebe417b03849db8df86db65ae886068de59ba146dd0a456955d7e684d"
+  },
+  {
+    "title": "Leerstijl/Onderzoek",
+    "file": "books/Leerstijl/Onderzoek.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "42d85390c62eb99032d562b36f77e402975026027abed818144e093ab84b02f1"
+  },
+  {
+    "title": "Leerstijl/Praktijk",
+    "file": "books/Leerstijl/Praktijk.wiki",
+    "summary": "Nieuw leerboek met hoofdstukken over leerstijl en een onderbouwde onderwijscontext",
+    "baserevid": 0,
+    "sha256": "9e905774160a07446072c9b4b2796f19c84e359dbe9fc812027665b931c2d937"
+  }
+]

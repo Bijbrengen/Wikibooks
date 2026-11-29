@@ -20,7 +20,7 @@ function pattern.content_after_starting_equal_sign( text ) -- :string or nil
     return mw.text.trim( text );
 end
 
--- This function will returns a string with the last segment from the url.
+-- This function will return a string with the last segment from the url.
 function pattern.last_segment_of_url( url ) -- :string
 	-- This will use the pattern "/.+$" to match any sequence of characters starting with '/' and ending with the end of the string. 
 	-- This will extract the last path segment from the URL.
@@ -73,7 +73,7 @@ function pattern.paramvalue( text )
     return param_table[2];
 end
 
--- This function will returns a string with the last segment from the url removed.
+-- This function will return a string with the last segment from the url removed.
 function pattern.remove_last_segment_from_url( url ) -- :string
 	-- The / character is a literal character that is matched in the string and seperates the segments in a URL
     -- The [^/] part of the pattern matches any character that is not a '/'. 

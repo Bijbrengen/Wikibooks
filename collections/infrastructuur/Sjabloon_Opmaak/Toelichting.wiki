@@ -36,7 +36,7 @@ Plaats rondom het op te maken ''&lt;object&gt;'' het sjabloon &#123;&#123;Opmaak
 |-
 |'''Definitie'''||betekenis van het object||Vrije keuze binnen de wikisyntax voor beschrijvingen||Leeg
 |-
-|'''Voortgang'''||progressie van het object||Een geheel getal tussen 0 en 100. Een % mag erachter.||0
+|'''Voortgang'''||progressie van het object||Een geheel getal tussen 0 en 100. Bij schaken: de zet (bijv. ''5w'', ''5b'' of ''10'').||0
 |-
 |'''Bron'''||bronnen waarmee het object wordt gevuld||<u>Een of meerdere</u> geldige wiki- of hyperlinks||Leeg
 |-
@@ -44,7 +44,7 @@ Plaats rondom het op te maken ''&lt;object&gt;'' het sjabloon &#123;&#123;Opmaak
 |-
 |'''Collectie'''||waar is het object een onderdeel van||<u>Een of meerdere</u> objectverwijzingen||Bij een boek zijn dit de pagina's van de reeksen waar het boek bij hoort.
 |-
-|'''Onderdeel'''||uit welke onderdelen bestaat het object||<u>Een of meerdere</u> objectverwijzingen||Bij een boek zijn dit de pagina's van de hoofdstukken van het boek.
+|'''Onderdeel'''||uit welke onderdelen bestaat het object||<u>Een of meerdere</u> objectverwijzingen. Bij schaken: de naam of index van de partij uit een PGN.||Bij een boek zijn dit de pagina's van de hoofdstukken van het boek.
 |}
 Let op!
 * Als er wordt gesproken van <u>een of meerdere</u> waarden, dan dient men die waarden te scheiden door komma's. 
@@ -114,11 +114,13 @@ Op dit moment zal het sjabloon een "floating" inhoudsopgave laten zien. In HTML 
 <pre>{{Opmaak|Leeftijd|25-05-2005}}</pre> geeft de leeftijd weer gebaseerd op de datum.
 
 === Schaakbord ===
+Het sjabloon kan een schaakbord weergeven op drie manieren (meestal automatisch herkend):
+
+==== Handmatig (Bord positie) ====
+Je tekent het bord na met de onbenoemde parameters:
 <pre>{{Opmaak
-| Object = Bord
+| Object = Schaak
 | Definitie = Barnes Opening
-| Beschrijving = De eerste zet van de Barnes opening is '''f3'''
-| Orientatie = wit
 |
 8 |rd|nd|bd|qd|kd|bd|nd|rd|
 7 |pd|pd|pd|pd|pd|pd|pd|pd|
@@ -129,7 +131,25 @@ Op dit moment zal het sjabloon een "floating" inhoudsopgave laten zien. In HTML 
 2 |pl|pl|pl|pl|pl|  |pl|pl|
 1 |rl|nl|bl|ql|kl|bl|nl|rl|
    a  b  c  d  e  f  g  h
-}}</pre> maakt automatisch een schaakbord op.
+}}</pre>
+
+==== PGN (Partij simulatie) ====
+Je plakt een PGN-partij en geeft eventueel aan bij welke zet je wilt stoppen:
+<pre>{{Opmaak
+| Object = Schaak
+| 1. d4 f5 2. a3 Nf6 3. Nc3 e6 4. Bf4 a6 5. e3 d5 *
+| Voortgang = 4b
+| Onderdeel = Stein opening
+}}</pre>
+* '''Voortgang''': Toont de stelling na deze zet (bijv. `5w` voor wit's 5e zet, `5b` voor zwart).
+* '''Onderdeel''': Kiest de juiste partij/hoofdstuk uit een PGN-bestand met meerdere items.
+
+==== FEN (Statische positie) ====
+Voor een directe weergave van een stelling:
+<pre>{{Opmaak
+| Object = Schaak
+| rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1
+}}</pre>
 
 == Module ==
 Het sjabloon Opmaak gebruikt de LUA scripting in [[Module:Layout]] en al zijn submodules voor de opmaak-functionaliteit. 

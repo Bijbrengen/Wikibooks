@@ -1,0 +1,170 @@
+[
+  {
+    "title": "Leerparadijs/Inleiding",
+    "file": "books/Leerparadijs/Inleiding.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424466,
+    "sha256": "aa5ab618871354cc62afb61a91abc9c3d7231690ab57723a9e5cba08f9e51acd"
+  },
+  {
+    "title": "Leerparadijs/Onderwijs",
+    "file": "books/Leerparadijs/Onderwijs.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424467,
+    "sha256": "3547f4e04bd618fa62b37a880b5abe0613dc69633f1f7186401760f8c0ad2dd7"
+  },
+  {
+    "title": "Entreprenasium/Inleiding",
+    "file": "books/Entreprenasium/Inleiding.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424414,
+    "sha256": "161b4183cf814a7bf409c4507b12118858d274a092d31ad412cf45965a5bdfae"
+  },
+  {
+    "title": "Entreprenasium/Projecten",
+    "file": "books/Entreprenasium/Projecten.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424417,
+    "sha256": "801655e8d53f7b611e7847c0fb1e80f2967dac2b78f8ddcfef15f258ac7675dd"
+  },
+  {
+    "title": "Entreprenasium/Rollen",
+    "file": "books/Entreprenasium/Rollen.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424418,
+    "sha256": "667cf6388a13989c711e611fa612aa5eae6ac0be332b9ba4a2f02a7f597718cc"
+  },
+  {
+    "title": "Ondernemend leren/Methode",
+    "file": "books/Ondernemend leren/Methode.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434281,
+    "sha256": "df96f14a9b370bde41102935ae21fc19205cb6de246af6221bb6781b6925be20"
+  },
+  {
+    "title": "Ondernemend leren/Implementatie",
+    "file": "books/Ondernemend leren/Implementatie.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434282,
+    "sha256": "75e1c4c06a02d7d79f34e00f574771cd2f407b9491762210c4ebf5d6e5079ed8"
+  },
+  {
+    "title": "Onderwijsarchitect/Inleiding",
+    "file": "books/Onderwijsarchitect/Inleiding.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 431702,
+    "sha256": "f777a99c91a3728811f7ba8c24102c1c525fae964d339e680f3f488b75a1214e"
+  },
+  {
+    "title": "Onderwijsarchitect/Werkwijze",
+    "file": "books/Onderwijsarchitect/Werkwijze.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434277,
+    "sha256": "568b42381502b0c47705203b219ca08b87fb951f2599fc8f5b513cf299db4104"
+  },
+  {
+    "title": "Leerbroedplaats/Kenmerken",
+    "file": "books/Leerbroedplaats/Kenmerken.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424463,
+    "sha256": "b3971532deda92a6b8c6c49711f9f6c0b7d99e2082a05213fa2c68b8de8938b9"
+  },
+  {
+    "title": "Leerbroedplaats/Pretpark",
+    "file": "books/Leerbroedplaats/Pretpark.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424465,
+    "sha256": "d8d5160533d5bb6ccbccfcff547c95a558a2b501ec8fc99ae8a977920adc7b8a"
+  },
+  {
+    "title": "Leerattractie/Inleiding",
+    "file": "books/Leerattractie/Inleiding.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424459,
+    "sha256": "6b3c74103d8c82048c70dcdf1fb410d668ba33b718f9bb0fc534e2548227922d"
+  },
+  {
+    "title": "Leerattractie/Leerpret",
+    "file": "books/Leerattractie/Leerpret.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424460,
+    "sha256": "bf2cc3eda0906ee7b5bf181d6fe8fc653a8b6e768324417e3512cea42166d52f"
+  },
+  {
+    "title": "Speels leren/Inleiding",
+    "file": "books/Speels leren/Inleiding.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424605,
+    "sha256": "1b566f881136c899be5cacd88390e058485f30065e65a1bc4a7d131d0a6d0d1c"
+  },
+  {
+    "title": "Speels leren/Gebruik",
+    "file": "books/Speels leren/Gebruik.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434271,
+    "sha256": "1ee47c56e64cf33e68da702ac4831cd0babb22a768c8a6f599215dbada10fa6b"
+  },
+  {
+    "title": "Onderzoekend leren/Methode",
+    "file": "books/Onderzoekend leren/Methode.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434262,
+    "sha256": "9fd82d20203afa9a22e745828cd485a9caf9cd5b3104eea311fb2ed2d5033404"
+  },
+  {
+    "title": "Ontwerpend leren/Methode",
+    "file": "books/Ontwerpend leren/Methode.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434263,
+    "sha256": "8dea4a71d78dcebecc019f47c7e45ee4e5e6655b02250929748bf3e80c39f99e"
+  },
+  {
+    "title": "Leren leren/Leerstrategie",
+    "file": "books/Leren leren/Leerstrategie.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434279,
+    "sha256": "327e9545006b2ae1b461e3f8fb32a5dd52199bf40091e3a7ad32a9e16f5943b1"
+  },
+  {
+    "title": "Leren leren/Bewust",
+    "file": "books/Leren leren/Bewust.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 434273,
+    "sha256": "12234bf0f522354101646b2f04dde9712baf41e3a82fe8750b9836219befa131"
+  },
+  {
+    "title": "Zelf leren/Zelfregie",
+    "file": "books/Zelf leren/Zelfregie.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 423912,
+    "sha256": "2b740622311bbc279f08331489d8675f1355c3fc8cfd1e3a275180570277d665"
+  },
+  {
+    "title": "Vrij leren/Inleiding",
+    "file": "books/Vrij leren/Inleiding.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424610,
+    "sha256": "7f735f3fc25da51399f4a1be12d621d8e96cca919aeca22b3ceba6cb4d2592aa"
+  },
+  {
+    "title": "Vrij leren/Vrijheid",
+    "file": "books/Vrij leren/Vrijheid.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424612,
+    "sha256": "8caed00bbd6f14c189edf1583162d9d3c76b4b96b1f220869899d61f160bd37d"
+  },
+  {
+    "title": "Hypnotherapie/Theorie",
+    "file": "books/Hypnotherapie/Theorie.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424448,
+    "sha256": "27b704655e5f043dfece2cd8b71f9df5f0a0a44cc01aab932af345e49ea3e2a3"
+  },
+  {
+    "title": "Hypnotherapie/Zelfhypnose",
+    "file": "books/Hypnotherapie/Zelfhypnose.wiki",
+    "summary": "Aanvullende informatiebronnen bij dit hoofdstuk",
+    "baserevid": 424451,
+    "sha256": "508d898a2b498f0c5ae344dbd353126b927c950b8fb862e8f99c37485b554c4c"
+  }
+]

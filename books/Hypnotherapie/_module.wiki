@@ -11,3 +11,4 @@
 | Collectie = Zelftherapie
 | Onderdeel = Hypnose, Zelfhypnose, Therapie, Theorie, Toepassing
 }}
+[[Categorie:Psychologie]]

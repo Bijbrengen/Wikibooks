@@ -37,6 +37,7 @@ MISTAKE.NO_INTERFACE_TEMPLATE = "De [[Module:Layout|module Layout]] mag alleen a
 local WRONG = {};
 WRONG.COLOR              = "De kleur %s die is gespecificeerd met &lcub;&lcub;Opmaak | ... | Kleur = %s | ... &rcub;&rcub; moet een opsomming zijn van maximaal 3 hexadecimale (met of zonder de #) 6-digit kleurcodes!\nHier is een voorbeeld (blauw, oranje, paars); %s, %s, %s.";
 WRONG.FORMAT             = "Het formaat %s die is gespecificeerd met &lcub;&lcub;Opmaak | ... | Formaat  = %s | ... &rcub;&rcub; bestaat niet!\nGebruik een van de volgende types; %s.";
+WRONG.HTML               = "De HTML-opmaak in de parameter %s bevat een ongebalanceerde tag (bijvoorbeeld de &lt;%s&gt; tag). Zorg dat elke HTML-tag correct wordt geopend en afgesloten om lintfouten te voorkomen.";
 WRONG.INVOKE_PARAMETER   = "De invokeparameter %s die is gespecificeerd met &lcub;&lcub;#invoke | ... | %s  = %s | ... &rcub;&rcub; bestaat niet!\nGebruik het Opmaak sjabloon."
 WRONG.OBJECT             = "Het type object %s die is gespecificeerd met &lcub;&lcub;Opmaak | ... | Object  = %s | ... &rcub;&rcub; bestaat niet!\nGebruik een van de volgende types; %s.";
 WRONG.ORIENTATION        = "De orientatie %s die is gespecificeerd met &lcub;&lcub;Opmaak | ... | Orientatie = %s | ... &rcub;&rcub; bestaat niet!\nGebruik een van de volgende types; %s.";

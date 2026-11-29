@@ -2,7 +2,7 @@ local INFOBOX = {};
 
 INFOBOX.NAME = "Infobox";
 INFOBOX.NONE = "<br>Er bestaat nog geen infobox voor dit boek. Klik [[%s|hier]] om die aan te maken.<br>";
-INFOBOX.CATEGORY = "[[Categorie:Wikibooks:Boeken met infobox]]";
+INFOBOX.CATEGORY = "[[Categorie:Wikibooks:Boek met infobox]]";
 INFOBOX.BOOKTYPE = "Boekentype";
 INFOBOX.INSTRUCTION = "instructie";
 INFOBOX.NUMBER_OF_CHAPTER = "Aantal hoofdstukken";

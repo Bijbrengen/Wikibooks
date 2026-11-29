@@ -1,0 +1,13 @@
+{{Opmaak
+| Titel = Leerdoel
+| Object = Boek
+| Bron = Leerdoel boek logo.jpg
+| Definitie = Een leerdoel beschrijft een gewenste ontwikkeling in kennis, inzicht, vaardigheden, ervaring of handelen.
+| Beschrijving = Dit boek onderzoekt doelen vanuit de lerende, het onderwijs en de leeromgeving, met aandacht voor keuzes, formulering, leerwegen en beoordeling.
+| Formaat = html
+| Voortgang = 50
+| Support = Signaleer
+| Referentie = wikipedia
+| Collectie = Leren
+| Onderdeel = Inleiding, Begrippen, Formuleren, Dimensies, Leerwegen, Feedback en beoordeling, Praktijk
+}}

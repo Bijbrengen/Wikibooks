@@ -31,4 +31,9 @@ Door zelfregie te omarmen in zelf leren, wordt de leerling de architect van je e
 # '''Reflectie''': eerlingen worden aangemoedigd om te reflecteren op hun leerproces, de uitdagingen die ze zijn tegengekomen, de successen die ze hebben geboekt, en wat ze in de toekomst anders zouden doen.
 
 Deze structuur helpt om de nadruk te leggen op zelfstandig leren en actieve deelname van de leerlingen aan hun eigen educatieve traject.
-{{Opmaak|Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerpretpark ; https://www.leerpretpark.nl/ ; Leerpretpark ; Projectwebsite over leeromgevingen, leerpret en de Leerpret Engine.
+ | website ; Metacognitie en zelfregulatie ; https://www.onderwijskennis.nl/toolkit-leren-en-lesgeven/metacognitie-en-zelfregulatie ; Onderwijskennis ; Onderzoeksoverzicht over nadenken over en sturen van het eigen leerproces.
+ | website ; Gepersonaliseerd leren ; https://www.onderwijskennis.nl/kennisbank/gepersonaliseerd-leren-regie-over-je-eigen-leren ; Onderwijskennis ; Uitleg over gepersonaliseerd en zelfregulerend leren.
+}}

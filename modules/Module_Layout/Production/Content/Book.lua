@@ -107,7 +107,12 @@ function content.main( call )
 
     -- Categorization logic (Sjabloon:Boek)
     local title = mw.title.getCurrentTitle()
-    local categories = { "[[Categorie:Boek]]" }
+    local categories = {}
+    -- Only an actual main-namespace root page represents a book or series.
+    -- Template tests, documentation and chapters must not enter Categorie:Boek.
+    if title.namespace == 0 and not title.isSubpage then
+        table.insert(categories, "[[Categorie:Boek]]")
+    end
     
     -- Print version check
     local print_version = mw.title.new(title.prefixedText .. "/Printversie")

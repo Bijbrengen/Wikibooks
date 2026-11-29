@@ -1,10 +1,10 @@
 # Sjabloon:Opmaak
 
-Lokale mirror van Wikibooks-pagina's met prefix: Sjabloon:Opmaak
+Opgehaald: 2026-11-29T05:11:48.715567+00:00
 
-Opgehaald: 2026-04-24T07:36:17.4536399Z
+Status bij afwijkingen: zie de [vergelijking van online en lokale versies](../../reports/wikibooks-online-conflicten-2026-11-29/README.md).
 
-## Pagina's
+## Pagina’s
 
 - [Sjabloon:Opmaak](_module.wiki)
 - [Sjabloon:Opmaak/Test](Test.wiki)

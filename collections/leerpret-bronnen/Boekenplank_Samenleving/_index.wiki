@@ -1,25 +1,35 @@
 __NOTOC__ {{Kolommen automatisch|inhoud=
-== Ecologie ==
+== Milieu ==
 * [[Alternatieve energie]] 
+* [[Computersystemen/Groene ICT]]
 * [[Huishouden/Energiebesparing]]
 * [[Energietransitie]]
 * [[Save Our Future Today, a SOFT revolution]]
 
 == Economie en handel ==
-* [[Economie]] {{75%}}
-* [[Kennismanagement]] {{75%}}
-* [[Kostprijsberekening en interne informatievoorziening]] {{50%}}
+* [[Economie]] {{F3}}
+* [[Kennismanagement]] {{F3}}
+* [[Kostprijsberekening en interne informatievoorziening]] {{F2}}
 
 {{Bij elkaar houden|inhoud=
 == Mens en maatschappij ==
+* [[Manifest van de angst]]
+* [[:Categorie:Communicatie|Communicatie]] met o.a.:
+** [[:Categorie:Informatiewetenschap|Informatiewetenschap]]
+** [[:Categorie:Internet|Internet]]
+** [[:Categorie:Taal|Taal]]
 * [[Criminologie]]
-* [[Gender en diversiteit]] {{25%|Datum=20 juni 2005}}
+* [[:Categorie:Etiquette|Etiquette]]
+* [[Gender en diversiteit]] {{F1|Datum=20 juni 2005}}
+* [[:Categorie:Levensbeschouwing|Levensbeschouwing]]
 * [[Maatschappijleer]]
-* [[Netwerken]] {{25%}}
+* [[Veelvoorkomende misvattingen]]
+* [[Netwerken]] {{F1}}
 * [[Over beroemde personen]]
-* [[Samenleving]] {{25%}}
-* [[Genieten van seks]] {{50%}}
+* [[Samenleving]] {{F1}}
+* [[Genieten van seks]] {{F2}}
 * [[:Categorie:Sociale geschiedenis|Sociale geschiedenis]]
+* [[Welzijn en veiligheid]]
 }}
 
 {{Bij elkaar houden|inhoud=
@@ -29,30 +39,34 @@ Zie [[Boekenplank:Onderwijs en opleiding]]
 
 {{Bij elkaar houden|inhoud=
 == Politiek ==
-* [[Trotski voor beginners]] {{100%}}
+* [[Trotski voor beginners]] {{F4}}
 }}
 
 {{Bij elkaar houden|inhoud=
 == Psychologie ==
-* [[Hypnotherapie]] {{100%}}
-* [[Jungiaans woordenboek]] {{75%}}
-* [[Meditatie]] {{75%}}
-* [[Mindfulness]] {{75%}}
-* [[Parapsychologie]] {{75%}}
-* [[Visualisatie]] {{25%}}
-* [[Zelftherapie]] {{75%}}
+* [[Hypnotherapie]] {{F4}}
+* [[Jungiaans woordenboek]] {{F3}}
+* [[Meditatie]] {{F3}}
+* [[Mindfulness]] {{F3}}
+* [[Winnie de Poeh en de vrees voor het multiple choice-tentamen]] {{F4}}
+* [[Parapsychologie]] {{F3}}
+* [[Visualisatie]] {{F1}}
+* [[Zelftherapie]] {{F3}}
 }}
 
+{{Bij elkaar houden|inhoud=
 == Wonen ==
 * [[Erfdelen]] (collectieve woonvorm)
+* [[Handige Harry]] (klussen) {{F2}}
 * [[Portaal:Huisdierengids|Huisdierengids (portaal)]]
-* [[Huishouden]] {{75%}}
-* [[Inbraakpreventie]] {{75%|Datum=10 september 2010}}
-* [[Kookboek]] {{75%}}
-* [[Leer jezelf ecologisch tuinieren]] {{25%|Datum=29 juli 2008}}
+* [[Huishouden]] {{F3}}
+* [[Inbraakpreventie]] {{F3|Datum=10 september 2010}}
+* [[Kookboek]] {{F3}}
+* [[Leer jezelf ecologisch tuinieren]] {{F1|Datum=29 juli 2008}}
+}}
 }}
 
 {{Navigatie boekenplanken}}
 
-[[Categorie:Boekenplank| ]]
 [[Categorie:Samenleving| ]]
+[[Categorie:Boekenplank|{{Substr|{{PAGENAME}}|{{#Expr:{{Instr|{{PAGENAME}}|:}}+1}}}}]]

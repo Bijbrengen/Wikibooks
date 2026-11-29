@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Onderzoekend%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Onderzoekend leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 4,
   "pages": [
     {
@@ -10,26 +10,26 @@
       "file": "_module.wiki",
       "pageid": 40484,
       "contentmodel": "wikitext",
-      "revid": 424692,
-      "parentid": 424122,
-      "timestamp": "2026-04-27T13:16:16Z",
-      "user": "BeeBringer",
+      "revid": 434260,
+      "parentid": 424692,
+      "timestamp": "2026-11-28T23:24:43Z",
+      "user": "Erik Baas",
       "comment": "",
-      "sha1": "e6959f9666702b41f3a1433e64733344216a6530",
-      "bytes": 951
+      "sha1": "6ea563802ec776217b591702d986bed77d0562af",
+      "bytes": 959
     },
     {
       "title": "Onderzoekend leren/Methode",
       "file": "Methode.wiki",
       "pageid": 40486,
       "contentmodel": "wikitext",
-      "revid": 424548,
-      "parentid": 420072,
-      "timestamp": "2026-04-26T18:06:11Z",
+      "revid": 434315,
+      "parentid": 434262,
+      "timestamp": "2026-11-29T05:48:20Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "84a2ec662dd8d11c58e3ba69274d829bbc52c3b8",
-      "bytes": 4584
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "b82c51399cb6db14825ed09b1d724daf51ff931f",
+      "bytes": 4924
     },
     {
       "title": "Onderzoekend leren/Technologie",

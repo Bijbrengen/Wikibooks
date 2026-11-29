@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Mindfulness",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Mindfulness",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 10,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 40834,
       "contentmodel": "wikitext",
-      "revid": 424679,
-      "parentid": 424115,
-      "timestamp": "2026-04-27T13:11:04Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "898904bb1436ac88a6aa84451f7ac37254f14d8d",
-      "bytes": 964
+      "revid": 432369,
+      "parentid": 424679,
+      "timestamp": "2026-11-10T14:13:07Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "4350775fa1bf5045af4349f6decf1d4340920844",
+      "bytes": 991
     },
     {
       "title": "Mindfulness/Concept",

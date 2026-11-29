@@ -1,9 +1,9 @@
 # Sjabloon:Index Visualisatie
 
-Lokale mirror van Wikibooks-pagina's met prefix: Sjabloon:Index Visualisatie
+Opgehaald: 2026-11-29T05:11:48.716915+00:00
 
-Opgehaald: 2026-04-24T07:38:24.0663308Z
+Status bij afwijkingen: zie de [vergelijking van online en lokale versies](../../reports/wikibooks-online-conflicten-2026-11-29/README.md).
 
-## Pagina's
+## Pagina’s
 
-- [Sjabloon:Index Visualisatie](_module.wiki)
+- [Sjabloon:Index Visualisatie](_module.wiki) — niet aangetroffen op Wikibooks

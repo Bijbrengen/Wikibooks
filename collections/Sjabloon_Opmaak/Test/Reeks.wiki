@@ -12,7 +12,7 @@
 <!--
 | Titel = Ondernemend leren
 -->
-| Referentie = wikipedia, wikijunior
+| Referentie = wikipedia<!--, wikijunior-->
 | textregel 1
 | textregel 2
 }}

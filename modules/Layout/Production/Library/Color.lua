@@ -1,4 +1,4 @@
-﻿local color = {}
+local color = {}
 
 -- This function returns an array of shades based on the r, g, b color and the number of tones.
 function color.shades( r, g, b, tones ) -- : array
@@ -22,7 +22,33 @@ function color.tints( r, g, b, tones ) -- : array
     return tints;
 end
 
--- Only allow 6-digit hexadecimal color codes
+local NAMES = {
+    orange = "#FFA500",
+    blue = "#0000FF",
+    red = "#FF0000",
+    green = "#008000",
+    yellow = "#FFFF00",
+    purple = "#800080",
+    black = "#000000",
+    white = "#FFFFFF",
+    gray = "#808080",
+    grey = "#808080",
+}
+
+-- Map a color name to a hex code if possible
+function color.map( name )
+    if not name then return nil end
+    name = mw.text.trim( name:lower() )
+    if string.sub( name, 1, 1 ) == "#" then return name end
+    if NAMES[ name ] then return NAMES[ name ] end
+    
+    -- If it's a 6-digit hex without #, add it
+    if string.match( name, "^%x%x%x%x%x%x$" ) then return "#" .. name end
+    
+    return name
+end
+
+-- Check if the color code or name is valid
 function color.valid( hexacode ) -- : boolean
 	-- Allow a single code as well as an array of codes
 	local codes = {};
@@ -32,14 +58,19 @@ function color.valid( hexacode ) -- : boolean
 	-- All codes must be correct
 	for index, value in ipairs( codes ) do
 		--The code should be a string
-	    if not type( value ) == "string" then return false; end
-	    value = mw.text.trim( value );
+	    if type( value ) ~= "string" then return false; end
+	    value = mw.text.trim( value:lower() );
+	    
 	    -- Skip empty values
 	    if value ~= "" then
-	    	-- Allow codes without the # prefix
-	        if string.sub( value, 1, 1 ) ~= "#" then value = "#" .. value; end
-        	-- The string.match( hexcode, "^#(%x%x%x)$" ) check is also correct for colorcodes but not in this module
-	        if not string.match( value, "^#(%x%x%x%x%x%x)$" ) then return false; end
+	        -- Check if it's a known name
+	        if NAMES[ value ] then
+                -- Valid
+            else
+	    	    -- Check if it's a valid hex code (with or without #)
+	    	    if string.sub( value, 1, 1 ) ~= "#" then value = "#" .. value; end
+	            if not string.match( value, "^#%x%x%x%x%x%x$" ) then return false; end
+	        end
 	    end
 	end
 	return true;

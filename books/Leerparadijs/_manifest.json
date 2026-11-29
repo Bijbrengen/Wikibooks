@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Leerparadijs",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Leerparadijs",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 5,
   "pages": [
     {
@@ -23,26 +23,26 @@
       "file": "Inleiding.wiki",
       "pageid": 42572,
       "contentmodel": "wikitext",
-      "revid": 424466,
-      "parentid": 424250,
-      "timestamp": "2026-04-26T17:58:18Z",
+      "revid": 434300,
+      "parentid": 424466,
+      "timestamp": "2026-11-29T05:46:28Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "9647d827f0b30de7ba49f38e7ab64774d5b68d59",
-      "bytes": 7762
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "31ca1598e38ad75990722f545a291c8a1c117956",
+      "bytes": 8156
     },
     {
       "title": "Leerparadijs/Onderwijs",
       "file": "Onderwijs.wiki",
       "pageid": 42586,
       "contentmodel": "wikitext",
-      "revid": 424467,
-      "parentid": 424251,
-      "timestamp": "2026-04-26T17:58:24Z",
+      "revid": 434301,
+      "parentid": 424467,
+      "timestamp": "2026-11-29T05:46:35Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "457fe5a4785d9721d1df030f1cb7f5b19bacfdd7",
-      "bytes": 18967
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "7263b0d18ef55cb3bc99162fad583effee022565",
+      "bytes": 19564
     },
     {
       "title": "Leerparadijs/Organisatie",

@@ -74,7 +74,7 @@ Het doel van de serie over de onderwijsprofessional is een aantal boeken te publ
 |style="color: black; background-color:#F26522;width:1%;"|
 |-
 |width=1%| {{Klik|Afbeelding=Wikibooks-logo.svg|Grootte=20px|Link=Onderwijzer/Doel#Leerdoel}}
-|style="color: black; background-color:#FFFFFF;"| <span style="color: #000000;">'''N'''</span> [[Leren leren/Doel|leerdoel]]
+|style="color: black; background-color:#FFFFFF;"| <span style="color: #000000;">'''N'''</span> [[Leren leren/Opbrengst|leerdoel]]
 |style="color: black; background-color:#F26522;width:1%;"|
 |width=1%| {{Klik|Afbeelding=Wikibooks-logo.svg|Grootte=20px|Link=Onderwijstechnoloog}}
 |style="color: black; background-color:#FFFFFF;"| <span style="color: #000000;">'''N'''</span> {{Wp|Onderwijstechnoloog|Onderwijstechnoloog}}

@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Hypnotherapie",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Hypnotherapie",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 6,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 39855,
       "contentmodel": "wikitext",
-      "revid": 424669,
-      "parentid": 424111,
-      "timestamp": "2026-04-27T13:08:28Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "a23d01fdac5908d1eda1da944a8b005950635645",
-      "bytes": 1229
+      "revid": 433463,
+      "parentid": 424669,
+      "timestamp": "2026-11-20T15:08:29Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "a45607d42636c3f9a6a6fa4fbe882197bd53e4e7",
+      "bytes": 1255
     },
     {
       "title": "Hypnotherapie/Hypnose",
@@ -36,13 +36,13 @@
       "file": "Theorie.wiki",
       "pageid": 39861,
       "contentmodel": "wikitext",
-      "revid": 424448,
-      "parentid": 424362,
-      "timestamp": "2026-04-26T17:56:33Z",
+      "revid": 434322,
+      "parentid": 424448,
+      "timestamp": "2026-11-29T05:49:13Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "45231227623323302d37a7c7ad18441d09f9d640",
-      "bytes": 6965
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "7468c4fbb015c5717b8df9a5ad3a426c216a85f6",
+      "bytes": 7262
     },
     {
       "title": "Hypnotherapie/Therapie",
@@ -75,13 +75,13 @@
       "file": "Zelfhypnose.wiki",
       "pageid": 43425,
       "contentmodel": "wikitext",
-      "revid": 424451,
-      "parentid": 404610,
-      "timestamp": "2026-04-26T17:56:51Z",
+      "revid": 434323,
+      "parentid": 424451,
+      "timestamp": "2026-11-29T05:49:20Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "0af189cb5be880a03966e71a7ffefcbf56270200",
-      "bytes": 3104
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "852d8b6ce44c7c193fa33a5d94aa5b643b360d2a",
+      "bytes": 3579
     }
   ]
 }

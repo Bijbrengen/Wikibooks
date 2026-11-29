@@ -95,4 +95,8 @@ Juist in organisaties waar men al intensief de processen van onderwijsontwikkeli
 | [https://www.amadeuslyceum.nl/ Amadeus Lyceum] || [https://www.kpcgroep.nl/ KPC Groep]
 |}
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Onderwijsarchitect ; https://www.onderwijsarchitect.nl/ ; Onderwijsarchitect ; Website over begeleiding bij onderwijsontwerp en professionalisering.
+ | website ; Gepersonaliseerd leren ; https://www.onderwijskennis.nl/kennisbank/gepersonaliseerd-leren-regie-over-je-eigen-leren ; Onderwijskennis ; Uitleg over gepersonaliseerd en zelfregulerend leren.
+}}

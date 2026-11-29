@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Leerbroedplaats",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Leerbroedplaats",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 5,
   "pages": [
     {
@@ -36,13 +36,13 @@
       "file": "Kenmerken.wiki",
       "pageid": 45100,
       "contentmodel": "wikitext",
-      "revid": 424463,
-      "parentid": 420403,
-      "timestamp": "2026-04-26T17:58:01Z",
+      "revid": 434309,
+      "parentid": 424463,
+      "timestamp": "2026-11-29T05:47:35Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "98450c03cad8a440289a0b809a9914e05015a48c",
-      "bytes": 4445
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "cd4cc7e85ade982ecc23a1fed14a0a63c4fe349a",
+      "bytes": 4771
     },
     {
       "title": "Leerbroedplaats/Organisatie",
@@ -62,13 +62,13 @@
       "file": "Pretpark.wiki",
       "pageid": 45765,
       "contentmodel": "wikitext",
-      "revid": 424465,
-      "parentid": 414297,
-      "timestamp": "2026-04-26T17:58:12Z",
+      "revid": 434310,
+      "parentid": 424465,
+      "timestamp": "2026-11-29T05:47:43Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "9dc7109be2a83c26f9241af2d047d37616f39423",
-      "bytes": 4538
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "ddb87f3160dc4df7862ab05d891ec30d3bcc3386",
+      "bytes": 4876
     }
   ]
 }

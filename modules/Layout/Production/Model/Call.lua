@@ -70,21 +70,8 @@ function call.init ( CFG, environment )
     instance.add_new_debug   = function(...) return methods.add_new_debug(instance, ...) end
     instance.add_new_mistake = function(...) return methods.add_new_mistake(instance, ...) end
     
-    -- Bind module loading to the selected environment and its fallback chain.
-    -- We automatically deep-copy any returned tables to prevent shared state pollution.
-    local array = CFG.INCLUDE( instance.environment, "array" );
-    local function copy_if_table( ... )
-        local results = { ... };
-        for i = 1, #results do
-            if type( results[i] ) == "table" then
-                results[i] = array.copy( results[i] );
-            end
-        end
-        return unpack( results );
-    end
-
-    instance.include          = function ( ... ) return copy_if_table( CFG.INCLUDE( instance.environment, ... ) ) end;
-    instance.include_optional = function ( ... ) return copy_if_table( CFG.INCLUDE_OPTIONAL( instance.environment, ... ) ) end;
+    instance.include          = function ( ... ) return CFG.INCLUDE( instance.environment, ... ) end;
+    instance.include_optional = function ( ... ) return CFG.INCLUDE_OPTIONAL( instance.environment, ... ) end;
     
     instance.add_new_debug("The Call object has been initialized");
     
@@ -92,4 +79,3 @@ function call.init ( CFG, environment )
 end
 
 return call;
-

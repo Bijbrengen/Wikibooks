@@ -11,3 +11,5 @@
 | Collectie = Zelftherapie
 | Onderdeel = Inleiding, Acceptatie, Focussen, Chöd, Eetmeditatie, Gatha, Tonglen, TM
 }}
+
+[[Categorie:Psychologie]]

@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Ondernemend%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Ondernemend leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 5,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 39735,
       "contentmodel": "wikitext",
-      "revid": 431369,
-      "parentid": 424682,
-      "timestamp": "2026-10-27T12:36:53Z",
+      "revid": 434255,
+      "parentid": 433305,
+      "timestamp": "2026-11-28T23:24:35Z",
       "user": "Erik Baas",
-      "comment": "verwijderd uit Categorie:Wikijunior-boeken",
-      "sha1": "576c288a18bbd69159f75cc4ce38db4131faa934",
-      "bytes": 1780
+      "comment": "",
+      "sha1": "de763461254450eb2170a285cb3c2a108bf1da7d",
+      "bytes": 1812
     },
     {
       "title": "Ondernemend leren/Doelgroep",
@@ -36,26 +36,26 @@
       "file": "Implementatie.wiki",
       "pageid": 39752,
       "contentmodel": "wikitext",
-      "revid": 424503,
-      "parentid": 424241,
-      "timestamp": "2026-04-26T18:01:53Z",
+      "revid": 434306,
+      "parentid": 434282,
+      "timestamp": "2026-11-29T05:47:13Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "1c0128cd8e6175616b31c25d085802ba6f209772",
-      "bytes": 11378
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "415d3b3ea640308bf7aa9e4e19d1285ea126be5e",
+      "bytes": 11805
     },
     {
       "title": "Ondernemend leren/Methode",
       "file": "Methode.wiki",
       "pageid": 39749,
       "contentmodel": "wikitext",
-      "revid": 424504,
-      "parentid": 424242,
-      "timestamp": "2026-04-26T18:01:59Z",
+      "revid": 434305,
+      "parentid": 434281,
+      "timestamp": "2026-11-29T05:47:05Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "f2890327ac15d4c9d3656d49d09bfa460c1bddc8",
-      "bytes": 15440
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "26ec6d6ad3b5f5ab4288cfaafa8d608712720c73",
+      "bytes": 16049
     },
     {
       "title": "Ondernemend leren/Productief",

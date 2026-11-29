@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Sjabloon:Opmaak",
+    "file": "collections/Sjabloon_Opmaak/_module.wiki",
+    "baserevid": 434238,
+    "sha256": "af506b2c47f2285c50db692c0cfd38450324c16836114936058fc0b4f912805e",
+    "summary": "Voorkom boekcategorie op sjabloonsubpagina’s met afzonderlijke controles voor naamruimte en voorpagina"
+  },
+  {
+    "title": "Module:Layout/Production/Content/Book",
+    "file": "modules/Module_Layout/Production/Content/Book.lua",
+    "baserevid": 434237,
+    "sha256": "c6f40e7da9e7beb7f269b2d18f12f37d2dd820bc9c3f6d9347852f17c8fe757b",
+    "summary": "Herstel boekcategorie uitsluitend op voorpagina’s in de hoofdnaamruimte"
+  },
+  {
+    "title": "Module:Layout/Production/Content/Series",
+    "file": "modules/Module_Layout/Production/Content/Series.lua",
+    "baserevid": 434236,
+    "sha256": "1dcf8363f68809726b0f76f67fbfbcda074c14bac1f0819e2c8fb044563375ba",
+    "summary": "Herstel boekcategorie uitsluitend op reeksvoorpagina’s in de hoofdnaamruimte"
+  }
+]

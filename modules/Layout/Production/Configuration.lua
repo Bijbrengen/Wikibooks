@@ -27,6 +27,14 @@ local path_cache = {};
 local function include_modules( environment, required, ... ) -- : unpack of LUA submodules
     -- The variable number of arguments are the module names.
     local modules   = {...};
+    
+    -- Guard clause: ensure all requested modules are actually strings to prevent string.gmatch crashes
+    for _, modulename in ipairs( modules ) do
+        if type(modulename) ~= "string" then
+            error(string.format("Module:Layout INCLUDE expects string arguments for module names, got %s", type(modulename)), 2)
+        end
+    end
+
     local requested_environment = environment;
     local found_environment = nil;
     for index, value in ipairs( CFG.ENVIRONMENTS ) do

@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Model%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Model leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 5,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 40516,
       "contentmodel": "wikitext",
-      "revid": 424680,
-      "parentid": 424116,
-      "timestamp": "2026-04-27T13:11:17Z",
-      "user": "BeeBringer",
+      "revid": 434264,
+      "parentid": 424680,
+      "timestamp": "2026-11-28T23:25:14Z",
+      "user": "Erik Baas",
       "comment": "",
-      "sha1": "b45221329f0aaa4d1a64e9a2923f7de4d103fd4a",
-      "bytes": 808
+      "sha1": "17a8b601034a1fe008c31e6df0501e70d3c3a8a1",
+      "bytes": 816
     },
     {
       "title": "Model leren/Inleiding",
@@ -36,26 +36,26 @@
       "file": "Methode.wiki",
       "pageid": 40525,
       "contentmodel": "wikitext",
-      "revid": 424496,
-      "parentid": 407464,
-      "timestamp": "2026-04-26T18:01:13Z",
-      "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "511629d5eb13f3564e552c29090865c5de8e3a57",
-      "bytes": 1175
+      "revid": 434266,
+      "parentid": 424496,
+      "timestamp": "2026-11-28T23:25:17Z",
+      "user": "Erik Baas",
+      "comment": "",
+      "sha1": "564517fe353413bfc656cb60dea065044fd62a22",
+      "bytes": 1189
     },
     {
       "title": "Model leren/Reproductief",
       "file": "Reproductief.wiki",
       "pageid": 40523,
       "contentmodel": "wikitext",
-      "revid": 424497,
-      "parentid": 407476,
-      "timestamp": "2026-04-26T18:01:18Z",
-      "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "d00dfcd8616dba48f7f0511fc6d8ffa00cbc5fa6",
-      "bytes": 2192
+      "revid": 434265,
+      "parentid": 424497,
+      "timestamp": "2026-11-28T23:25:15Z",
+      "user": "Erik Baas",
+      "comment": "",
+      "sha1": "c6c6fae23749d0bd29656dd6c7217582a504cfc5",
+      "bytes": 2202
     },
     {
       "title": "Model leren/Vrijheid",

@@ -1,0 +1,45 @@
+{{Opmaak}}
+== Kanten ==
+Een leerdoel kan gaan over denken, voelen, samenwerken, handelen of nadenken over het eigen leren. Deze dimensies kunnen in één activiteit samenkomen. Een project presenteren kan bijvoorbeeld kennis van de inhoud, afstemming met anderen, spreken en reflectie op de eigen aanpak omvatten.
+
+* '''Cognitief''': informatie herinneren, begrijpen, toepassen, onderzoeken of inzichten verbinden.
+* '''Affectief''': aandacht, belangstelling, waardering en persoonlijke betrokkenheid verkennen.
+* '''Sociaal''': contact maken, overleggen, samenwerken en bijdragen aan een groep.
+* '''Motorisch''': bewegen, een handeling oefenen, uitvoeren en verfijnen.
+* '''Metacognitief''': ervaringen onderzoeken en het eigen leren plannen, volgen en bijstellen.
+
+Dit zijn manieren om vragen te stellen over een doel. Niet ieder doel hoeft alle dimensies te bevatten en de grenzen ertussen zijn niet scherp. Het eerdere overzicht in [[Leren leren/Opbrengst]] gebruikt ook andere benamingen en indelingen.
+
+== Niveaus ==
+Een taxonomie ordent typen of niveaus van doelen. De cognitieve taxonomie van Bloom en latere bewerkingen worden bijvoorbeeld gebruikt om onderscheid te maken tussen onthouden, begrijpen, toepassen, analyseren, evalueren en creëren. Zulke werkwoorden helpen om een bedoeling te bespreken; een enkel werkwoord bepaalt niet vanzelf de moeilijkheid van een taak. Voorkennis, ondersteuning, complexiteit en context doen mee.<ref>[https://www.tudelft.nl/teaching-support/educational-advice/design/construct-learning-objective Construct learning objectives], TU Delft.</ref>
+
+Een model voor een leertaal verkent daarnaast vijf reeksen leeracties en veronderstelt daarin dat een hoger niveau lagere niveaus binnen diezelfde dimensie omvat. Dat is een ontwerpaanname die inhoudelijke en empirische toetsing vraagt. Er volgt niet uit dat iedere lerende een vaste ladder moet doorlopen, dat de hoogste actie altijd het beste doel is of dat een hoger label meer leerimpact bewijst.
+
+== Leeracties ==
+
+Een voorstel voor een leertaal gebruikt de volgende vijf reeksen. Zij maken zichtbaar welke soorten handelingen in een leeruitspraak kunnen worden besproken. Het zijn gekozen woorden en voorgestelde niveaus, geen wetenschappelijk vastgestelde indeling van alle leren.
+
+{| class="wikitable"
+! Dimensie !! Mogelijke reeks van lager naar hoger
+|-
+| Cognitief || herinneren → begrijpen → hanteren → onderzoeken → integreren
+|-
+| Affectief || focussen → interesseren → waarderen → sympathiseren → verinnerlijken
+|-
+| Sociaal || benaderen → overleggen → verbinden → participeren → versmelten
+|-
+| Motorisch || bewegen → modelleren → automatiseren → demonstreren → excelleren
+|-
+| Metacognitief || ervaren → beseffen → reflecteren → reguleren → produceren
+|}
+
+In dit voorstel betekent ''produceren'' bij de metacognitieve reeks het voortbrengen van nieuwe kennis. Het model veronderstelt dat een hoger niveau de lagere niveaus in dezelfde reeks omvat; de betekenis en empirische houdbaarheid van die relatie zijn nog te onderzoeken. Een niveau van een actie is geen meting van iemands werkelijke inspanning of bereikte ontwikkeling.
+
+Het oudere overzicht in [[Leren leren/Opbrengst]] combineert cognitieve en metacognitieve begrippen en noemt onder meer kennis, begrip, toepassing, analyse en reflectie; voor affectieve doelen aandacht, interesse, waardering, empathie en houding; voor sociale doelen contact, afspraak, relatie, coöperatie en team; en voor motorische doelen imaginatie, imitatie, automatisme, demonstratie en virtuositeit. Deze reeksen zijn historische ontwerpkeuzen en zijn niet zonder toelichting één op één gelijk aan de nieuwere werkwoorden.
+
+== Voorbeeld ==
+Bij een voedselproject kan een leerling ingrediënten onderzoeken, met anderen overleggen, voedsel bereiden en het proces evalueren. Het gekozen doel kan het bereiden van een maaltijd zijn; kennis, samenwerking en reflectie kunnen daarbij een rol spelen. Welke combinatie wenselijk en haalbaar is, bespreken de betrokkenen in de betreffende situatie.
+
+<references />
+
+{{Opmaak | Voettekst}}

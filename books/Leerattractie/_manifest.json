@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Leerattractie",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Leerattractie",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 5,
   "pages": [
     {
@@ -36,26 +36,26 @@
       "file": "Inleiding.wiki",
       "pageid": 46156,
       "contentmodel": "wikitext",
-      "revid": 424459,
-      "parentid": 419876,
-      "timestamp": "2026-04-26T17:57:38Z",
+      "revid": 434311,
+      "parentid": 424459,
+      "timestamp": "2026-11-29T05:47:50Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "6e35fdc5e4ba57121c2753da97ef772cc443b0b2",
-      "bytes": 6414
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "4f0bc121d4fffa3ff6e5e31831f2dd4271d18fe2",
+      "bytes": 6740
     },
     {
       "title": "Leerattractie/Leerpret",
       "file": "Leerpret.wiki",
       "pageid": 45078,
       "contentmodel": "wikitext",
-      "revid": 424460,
-      "parentid": 406033,
-      "timestamp": "2026-04-26T17:57:44Z",
+      "revid": 434312,
+      "parentid": 424460,
+      "timestamp": "2026-11-29T05:47:58Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "625a6c373324331f860d6da77ffbab64ac29572b",
-      "bytes": 1948
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "51a07a8c905f21c88c29f9356278be40b2354c51",
+      "bytes": 2286
     },
     {
       "title": "Leerattractie/Scan",

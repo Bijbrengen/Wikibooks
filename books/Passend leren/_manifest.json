@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Passend%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Passend leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 4,
   "pages": [
     {
@@ -49,13 +49,13 @@
       "file": "Visie.wiki",
       "pageid": 40067,
       "contentmodel": "wikitext",
-      "revid": 424558,
-      "parentid": 424333,
-      "timestamp": "2026-04-26T18:07:09Z",
-      "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "2767f96a7a9419dad4a5f2b136a11690ed3e6ecf",
-      "bytes": 4117
+      "revid": 434269,
+      "parentid": 424558,
+      "timestamp": "2026-11-28T23:26:39Z",
+      "user": "Erik Baas",
+      "comment": "",
+      "sha1": "56d1d862fb632c5d6ebf33ea52286d7fc9da14e7",
+      "bytes": 4111
     }
   ]
 }

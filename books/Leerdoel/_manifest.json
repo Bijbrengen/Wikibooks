@@ -1,0 +1,89 @@
+{
+  "source": "https://nl.wikibooks.org/wiki/Leerdoel",
+  "api": "https://nl.wikibooks.org/w/api.php",
+  "title": "Leerdoel",
+  "fetched_at_utc": "2026-11-29T06:07:30.528232+00:00",
+  "page_count": 8,
+  "pages": [
+    {
+      "title": "Leerdoel",
+      "file": "_module.wiki",
+      "pageid": 47155,
+      "contentmodel": "wikitext",
+      "revid": 434365,
+      "parentid": 434325,
+      "timestamp": "2026-11-29T06:24:51Z",
+      "user": "BeeBringer",
+      "comment": "",
+      "sha1": "6acdd4dc4922d2d67dbd24b2bd441d023fea7b95",
+      "bytes": 565
+    },
+    {
+      "title": "Leerdoel/Inleiding",
+      "file": "Inleiding.wiki",
+      "pageid": 47156,
+      "contentmodel": "wikitext",
+      "revid": 434342,
+      "parentid": 434341,
+      "timestamp": "2026-11-29T06:07:24Z",
+      "user": "BeeBringer",
+      "comment": "/* Verschillende perspectieven */",
+      "sha1": "e4933bbc6d35ee11fffc8d040da910afa7c2ac79",
+      "bytes": 1689
+    },
+    {
+      "title": "Leerdoel/Begrippen",
+      "file": "Begrippen.wiki",
+      "pageid": 47157,
+      "contentmodel": "wikitext",
+      "revid": 434344,
+      "sha1": "9f74588d65e8886909014adf49573938cfbc07b7",
+      "bytes": 2214
+    },
+    {
+      "title": "Leerdoel/Formuleren",
+      "file": "Formuleren.wiki",
+      "pageid": 47158,
+      "contentmodel": "wikitext",
+      "revid": 434346,
+      "sha1": "a3df168cadc569ef9b437b9eb939741b70f1a669",
+      "bytes": 2467
+    },
+    {
+      "title": "Leerdoel/Dimensies",
+      "file": "Dimensies.wiki",
+      "pageid": 47159,
+      "contentmodel": "wikitext",
+      "revid": 434349,
+      "sha1": "7ef40b66ef3442885f39d21d46d01411dd34268b",
+      "bytes": 4123
+    },
+    {
+      "title": "Leerdoel/Leerwegen",
+      "file": "Leerwegen.wiki",
+      "pageid": 47160,
+      "contentmodel": "wikitext",
+      "revid": 434352,
+      "sha1": "b8b9d43a17d2707f6f8fa62922c70ca1226e745f",
+      "bytes": 2112
+    },
+    {
+      "title": "Leerdoel/Feedback en beoordeling",
+      "file": "Feedback en beoordeling.wiki",
+      "pageid": 47161,
+      "contentmodel": "wikitext",
+      "revid": 434354,
+      "sha1": "a10ab0ac39c338fa314575b72e2808341a1c0c1a",
+      "bytes": 2085
+    },
+    {
+      "title": "Leerdoel/Praktijk",
+      "file": "Praktijk.wiki",
+      "pageid": 47162,
+      "contentmodel": "wikitext",
+      "revid": 434357,
+      "sha1": "e736b1fea5a687821a47b495a27159b14a3d2565",
+      "bytes": 1778
+    }
+  ]
+}

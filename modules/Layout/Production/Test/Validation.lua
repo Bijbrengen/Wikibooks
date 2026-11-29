@@ -1,10 +1,14 @@
-﻿local test = {};
+local test = {};
 
-local CFG      = require("Module:Layout/Configuration");
-local valid    = CFG.LOAD.LIBRARY_VALIDATION();
-local unittest = CFG.LOAD.LIBRARY_TEST();
+local CFG      = require("Module:Layout/Production/Configuration");
+local valid    = CFG.INCLUDE("production", "validation");
+local unittest = CFG.INCLUDE("production", "unittest");
 
 test = unittest:new();
+
+function test.main( frame )
+	return test.run( frame );
+end
 
 function test:test_Library_Validation_mediafile()
     self:assertFalse( valid.mediafile()               , "No parameter given" );
@@ -16,16 +20,7 @@ function test:test_Library_Validation_mediafile()
     self:assertTrue ( valid.mediafile( "Huma.JPG" )   , "Valid Huma.JPG" );
 end
 
-function test:test_Library_Validation_text()
-    self:assertFalse( valid.text()          , "No parameter given" );
-    self:assertFalse( valid.text( "" )      , "Empty parameter given" );
-    self:assertFalse( valid.text( {} )      , "No string given" );
-    self:assertFalse( valid.text( true )    , "Bool given" );
-    self:assertFalse( valid.text( nil )     , "Nil given" );
-    self:assertFalse( valid.text( " " )     , "One space" );
-    self:assertFalse( valid.text( "      " ), "Multiple spaces" );
-    self:assertTrue ( valid.text( "Test" )  , "Valid string" );
-end
+
 
 function test:test_Library_Validation_title()
 	local test_too_long = ""

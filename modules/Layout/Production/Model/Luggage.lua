@@ -9,19 +9,54 @@ function luggage.carry_on( call )
     -- All valid internal parameter names are listed in the hook configuration.
 	for _, parameter in ipairs( call.hook.PARAMETER ) do
 		call[ parameter ] = false;
-		if call.named[ parameter ] and call.named[ parameter ] ~= "" then
-			-- Free-text parameters can be copied directly.
-			if call.message.HOOK[ string.upper( parameter ) ] == nil then
-		        call[ parameter ] = call.named[ parameter ];
-			else
-				-- Enumerated parameters are translated via the localized hook table.
-				local search = array.search( call.message.HOOK[ string.upper( parameter ) ], call.named[ parameter ], true );	
-			    if search then 
-				    call[ parameter ] = call.hook[ string.upper( parameter ) ][ search ];
-			    end
-		    end
-		end		
+        
+        -- Support case-insensitive lookup for parameters (e.g. 'Referentie' matches 'reference')
+        for named_key, named_value in pairs( call.named ) do
+            if string.lower(named_key) == string.lower(parameter) and named_value ~= "" then
+                -- Free-text parameters can be copied directly.
+                if call.message.HOOK[ string.upper( parameter ) ] == nil then
+                    call[ parameter ] = named_value;
+                else
+                    -- Enumerated parameters are translated via the localized hook table.
+                    local search = array.search( call.message.HOOK[ string.upper( parameter ) ], named_value, true );	
+                    if search then 
+                        call[ parameter ] = call.hook[ string.upper( parameter ) ][ search ];
+                    end
+                end
+                break; -- Found a match, move to next parameter
+            end
+        end
     end	
+
+	-- SHORTHAND: Scan all unnamed parameters to see if they match any enumerated labels.
+	-- This allows shorthands like {{Opmaak | Voettekst}} or {{Opmaak | Boek | Voettekst}}.
+	local i = 1;
+	while call.unnamed[ i ] do
+		local shorthand = text.trim( call.unnamed[ i ] );
+		local matched = false;
+		
+		for _, parameter in ipairs( call.hook.PARAMETER ) do
+			-- Safety check: ensure the parameter hasn't been set and hook tables exist.
+			local hook_key = string.upper( parameter );
+			if ( not call[ parameter ] ) 
+				and call.message.HOOK and call.message.HOOK[ hook_key ] 
+				and call.hook and call.hook[ hook_key ] then
+				
+				local search = array.search( call.message.HOOK[ hook_key ], shorthand, true );
+				if search then
+					call[ parameter ] = call.hook[ hook_key ][ search ];
+					table.remove( call.unnamed, i );
+					matched = true;
+					break; -- Match found: re-check current index (which now contains the next element).
+				end
+			end
+		end
+		
+		if not matched then
+			i = i + 1; -- No match found: move to the next unnamed parameter.
+		end
+	end
+
 	return call;
 end
 

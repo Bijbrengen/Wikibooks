@@ -23,7 +23,7 @@ function inventory.color( call )
     	    colors[ index ] = text.trim( colors[ index ] );
     	    -- If the color is set we use it in stead of the default color
      		if colors[ index ] ~= "" then 
-      		    if string.sub( colors[ index ], 1, 1 ) ~= "#" then value = "#" .. colors[ index ]; else value = colors[ index ]; end
+      		    value = color.map( colors[ index ] );
       		end
         end
 	    local r, g, b = convert.hex_to_rgb( value:sub(2) );
@@ -49,24 +49,18 @@ function inventory.description( call )
 end
 
 function inventory.format( call )
-    if not call.format then call.format = "text"; end
     return call.format;
 end
 
 function inventory.object( call )
-	-- The functions from other modules that are used in this function
-	local array, text  = call.include( "array", "text" );
-
-	-- If the object parameter is not set, check if it is the first unnamed parameter
-	if ( not call.object ) and ( call.unnamed[1] ~= nil ) and array.search( call.message.HOOK.OBJECT, text.capitalize_first( call.unnamed[ 1 ] ) ) then
-		-- Convert the value of the first unnamed parameter in the installed language to the internal versions and set caal.object with it
-		call.object = call.hook.OBJECT[ array.search( call.message.HOOK.OBJECT, text.capitalize_first( call.unnamed[ 1 ] ) ) ];
-		-- Because the first unnamed parameter is in fact the object parameter, it should be removed from the unnamed parameter array.
-		table.remove( call.unnamed, 1 );
-	end
+    local title = mw.title.getCurrentTitle()
+    
+    -- Force user object for the User namespace (ID 2)
+    if title.namespace == 2 or title.nsText == "Gebruiker" then
+        return "user"
+    end
 
 	if not call.object then
-	    local title = mw.title.getCurrentTitle()
 	    if title.nsText == "Wikibooks" and title.baseText == "Infobox" then
 	        call.object = "infobox"
 	    elseif title.nsText == "Module" then

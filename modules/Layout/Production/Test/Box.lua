@@ -1,4 +1,4 @@
-﻿local test = {};
+local test = {};
 
 local CFG      = require( "Module:Layout/Production/Configuration" );
 local box     = CFG.INCLUDE( "production", "box" );

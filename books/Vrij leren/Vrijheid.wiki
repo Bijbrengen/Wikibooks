@@ -243,4 +243,8 @@ Zonder zelf heb je alleen bewustzijn
 Ga met je opvattingen in overleg!
 </poem>
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerpretpark ; https://www.leerpretpark.nl/ ; Leerpretpark ; Projectwebsite over leeromgevingen, leerpret en de Leerpret Engine.
+ | website ; Gepersonaliseerd leren ; https://www.onderwijskennis.nl/kennisbank/gepersonaliseerd-leren-regie-over-je-eigen-leren ; Onderwijskennis ; Uitleg over gepersonaliseerd en zelfregulerend leren.
+}}

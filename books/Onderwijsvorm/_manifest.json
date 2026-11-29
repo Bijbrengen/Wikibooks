@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Onderwijsvorm",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Onderwijsvorm",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 3,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 40314,
       "contentmodel": "wikitext",
-      "revid": 424690,
-      "parentid": 424121,
-      "timestamp": "2026-04-27T13:15:36Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "a17c7e5d5caead2f3ba9743899f2ebce1a60973b",
-      "bytes": 628
+      "revid": 433311,
+      "parentid": 424690,
+      "timestamp": "2026-11-19T13:20:56Z",
+      "user": "JopkeB",
+      "comment": "Overbodige categorie verwijderd",
+      "sha1": "d968e1fda3731044769d1107cb603ce434fe9e3f",
+      "bytes": 652
     },
     {
       "title": "Onderwijsvorm/Fenomenologisch onderwijs",
@@ -36,13 +36,13 @@
       "file": "Objectgeoriënteerd onderwijs.wiki",
       "pageid": 40295,
       "contentmodel": "wikitext",
-      "revid": 429015,
-      "parentid": 424540,
-      "timestamp": "2026-06-18T07:15:22Z",
-      "user": "Kuddekop",
+      "revid": 434284,
+      "parentid": 429015,
+      "timestamp": "2026-11-28T23:29:29Z",
+      "user": "Erik Baas",
       "comment": "",
-      "sha1": "f7dfaf35364154bba655abd34eaee2269c3e04be",
-      "bytes": 28842
+      "sha1": "cd5f02ff5844502a3f6b2e5ad3b91febf6158829",
+      "bytes": 28836
     }
   ]
 }

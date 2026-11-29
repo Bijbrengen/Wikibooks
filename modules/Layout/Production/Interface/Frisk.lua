@@ -1,4 +1,4 @@
-﻿-- This submodule checks all the values in the parameters of the call to the module Layout. 
+-- This submodule checks all the values in the parameters of the call to the module Layout. 
 -- It will warn the user if any mistakes are made.
 local frisk = {};
 
@@ -23,11 +23,11 @@ function frisk.color( call )
 end
 
 function frisk.definition( call )
-    return false;
+    return protocol.html( call, "definition" );
 end
 
 function frisk.description( call )
-    return false;
+    return protocol.html( call, "description" );
 end
 
 -- format is a reseverd function only for string so we can use it safely
@@ -77,7 +77,7 @@ function frisk.support( call )
 end
 
 function frisk.title( call )
-    return false;
+    return protocol.html( call, "title" );
 end
 
 -- This function checks parameters that are restricted by "enumeration" ( "enum" )
@@ -94,6 +94,28 @@ function protocol.enum( call, parameter )
 	end
 	
     return false;
+end
+
+-- This function checks if a string contains unbalanced HTML tags
+function protocol.html( call, parameter )
+	-- The functions from other modules that are used in this function
+	local text = call.include( "text" );
+	
+	-- If the parameter is defaulted then no frisk is needed.
+	if not call.named[ parameter ] or call.named[ parameter ] == "" then return false; end
+	local text_val = tostring( call[ parameter ] );
+	
+	local tags_to_check = {"sup", "sub", "span", "div", "b", "i", "u", "p", "strong", "em", "center"};
+	for _, tag in ipairs( tags_to_check ) do
+		local open_count = select(2, string.gsub( string.lower(text_val), "<" .. tag .. "[%s>]", ""));
+		local close_count = select(2, string.gsub( string.lower(text_val), "</" .. tag .. "%s*>", ""));
+		
+		if close_count ~= open_count then
+			return call.message.MISTAKE.WRONG.HTML, text.capitalize_first( parameter ), tag;
+		end
+	end
+	
+	return false;
 end
 
 -- This function checks if a string containing a list of wikipages is correct

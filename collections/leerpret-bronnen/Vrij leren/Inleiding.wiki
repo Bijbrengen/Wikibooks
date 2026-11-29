@@ -54,4 +54,8 @@ Om studenten te helpen hun eigen leerstijl en leerpaden te ontdekken, kunnen ler
 
 Door deze strategieën te gebruiken, kunnen studenten de vrijheid krijgen om hun eigen leerstijl en leerpaden te ontdekken binnen bestaande onderwijsvormen, waardoor ze betrokken blijven bij en gemotiveerd zijn voor hun leerproces.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerpretpark ; https://www.leerpretpark.nl/ ; Leerpretpark ; Projectwebsite over leeromgevingen, leerpret en de Leerpret Engine.
+ | website ; Gepersonaliseerd leren ; https://www.onderwijskennis.nl/kennisbank/gepersonaliseerd-leren-regie-over-je-eigen-leren ; Onderwijskennis ; Uitleg over gepersonaliseerd en zelfregulerend leren.
+}}

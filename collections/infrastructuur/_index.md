@@ -1,12 +1,10 @@
-# Leerpret-bronnen
+# infrastructuur
 
-Exacte lokale mirror van de opgegeven Wikibooks-pagina's.
+Opgehaald: 2026-11-29T05:11:48.711509+00:00
 
-Bronlijst: D:\repos\Leerpret\wikibooks\page-lists\infrastructuur.txt
+Status bij afwijkingen: zie de [vergelijking van online en lokale versies](../../reports/wikibooks-online-conflicten-2026-11-29/README.md).
 
-Opgehaald: 2026-04-27T09:00:55.0438416Z
-
-## Pagina's
+## Pagina’s
 
 - [Sjabloon:Opmaak](Sjabloon_Opmaak/_index.wiki)
 - [Sjabloon:Opmaak/PrefixIndex](Sjabloon_Opmaak/PrefixIndex.wiki)

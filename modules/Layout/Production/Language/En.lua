@@ -1,4 +1,15 @@
-﻿local LANGUAGE = {};
+local LANGUAGE = {};
+
+LANGUAGE.TEMPLATENAME = "Layout";
+
+local HOOK = {};
+HOOK.FORMAT         = { "Text", "HTML", "Header", "Footer" };
+HOOK.ORIENTATION    = { "Landscape",  "Portrait", "White", "Black" };
+HOOK.OBJECT         = { "Age", "Book", "Bookshelf", "Category", "Chapter", "Chess", "Concept", "Definition", "Description", "Gradient", "Infobox", "Logo", "Module", "Person", "Painting", "Progress", "Section", "Series", "Talk", "Template", "Toc", "User", "Wikijunior", "Wikipedia" };
+HOOK.PARAMETER      = { "Object", "Support", "Format", "Orientation", "Color", "Title", "Definition", "Description", "Progress", "Source", "Reference", "Collection", "Part" };
+HOOK.SUPPORT        = { "Ignore", "Signal", "Debug", "Help" };
+
+LANGUAGE.HOOK = HOOK;
 
 LANGUAGE.CHESS = {};
 LANGUAGE.CHESS.ABBREVIATION = {

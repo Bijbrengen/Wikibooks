@@ -6,7 +6,7 @@ Onderwijs vraagt veel sturing; leren vraagt veel zelf-regulatie. Als we deze zak
 Sturing kan je doen op grond van de organisatie of de interactie (sociale processen te behoeve van het leren). Als je zegt "ik ga leren in de klas", dan is de organisatievorm dat er meer dan een groep mensen in een lokaal bij elkaar zitten, maar het zegt nog weinig over welke interactie ze met elkaar hebben. Is er sprake van een docent die uitlegt aan de hele klas, dan ligt de interactie tussen 0% (docent heeft geen oog voor het publiek) en 100%/(aantal luisteraars). (Let op; vanuit de docerende beschouwd is de interactie misschien heel hoog, maar het draait bij het bepalen van de interactie om de lerende). Legt een docent iets aan een leerling apart uit dan ligt de interactie tussen de 0% (docent sluit totaal niet aan) en 100% (docent sluit precies aan). In het kader van leren door sociale processen is dus de interactievorm meerzeggend dan de organisatievorm. 
 
 De interactievormen zijn als te groeperen:
-# '''Individueel''' (0%), geen sociale interactie wat niet perse betekent dat het leren daardoor minder zal zijn zie [[Leren/Leren leren#Sociaal|Leren leren]].
+# '''Individueel''' (0%), geen sociale interactie wat niet perse betekent dat het leren daardoor minder zal zijn zie [[Leren leren#Sociaal|Leren leren]].
 # '''Duo''', 2 personen bijelkaar, (0%-100%), 
 # '''Triade''' (0% - 50%), 3 personen bij elkaar, is vanwege coalitievorming niet altijd wenselijk behalve als juist het inzien van sociale processen zelf het leerdoel zijn.
 # '''Groep''' (0% - 25%), 4-6 personen bij elkaar.

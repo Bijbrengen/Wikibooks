@@ -3,19 +3,20 @@ local response = {}
 
 function response.init()
     local instance = {
-        wikitext = ""
+        fragments = {}
     }
     
     function instance.add(result)
-        instance.wikitext = instance.wikitext .. result
+        if result and result ~= "" then
+            table.insert(instance.fragments, tostring(result))
+        end
     end
     
     function instance.get()
-        return instance.wikitext
+        return table.concat(instance.fragments)
     end
     
     return instance
 end
 
 return response;
-

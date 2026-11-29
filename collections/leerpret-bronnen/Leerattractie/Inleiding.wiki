@@ -66,4 +66,8 @@ Leerprestaties bij Leerlingen en Studenten. N.L. Arends. Rijksuniversiteit van G
 == Nadelen ==
 Critici wijze op het risico van oppervlakkigheid, waarbij het leerdoel ondergesneeuwd raakt door het entertainmentgehalte (infotainment). Er is ook discussie over de culturele afhankelijkheid van wat als 'aantrekkelijk' wordt ervaren, en over de moeilijk meetbare effecten op diepgaand leren.&nbsp;<ref>Kritisch omgaan met leermiddelen: de rol van academische experts. W. Smets. PEDAGOGISCHE STUDIËN https://doi.org/10.59302/3wvn4e552024 (101) 162-176</ref>
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerpretpark ; https://www.leerpretpark.nl/ ; Leerpretpark ; Projectwebsite over leeromgevingen, leerpret en de Leerpret Engine.
+ | website ; Onderzoeken en ontwerpen ; https://www.slo.nl/thema/meer/wetenschap/componenten/onderzoeken/ ; SLO ; Achtergrond over onderzoekend en ontwerpend leren in het onderwijs.
+}}

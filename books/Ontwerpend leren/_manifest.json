@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Ontwerpend%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Ontwerpend leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 6,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 40485,
       "contentmodel": "wikitext",
-      "revid": 424693,
-      "parentid": 424123,
-      "timestamp": "2026-04-27T13:16:32Z",
-      "user": "BeeBringer",
+      "revid": 434261,
+      "parentid": 424693,
+      "timestamp": "2026-11-28T23:24:45Z",
+      "user": "Erik Baas",
       "comment": "",
-      "sha1": "dcf53b05cafe0f28d9d5b3456d1b7f9a2a9b2653",
-      "bytes": 814
+      "sha1": "10102b872e297996184df6a54a221e15aed2b492",
+      "bytes": 822
     },
     {
       "title": "Ontwerpend leren/Inleiding",
@@ -36,13 +36,13 @@
       "file": "Methode.wiki",
       "pageid": 40495,
       "contentmodel": "wikitext",
-      "revid": 424552,
-      "parentid": 420067,
-      "timestamp": "2026-04-26T18:06:34Z",
+      "revid": 434316,
+      "parentid": 434263,
+      "timestamp": "2026-11-29T05:48:28Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "b908176c5ab101e1c4a155b7cb6c26cf98aede96",
-      "bytes": 1694
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "e1a2155ea9142c3a693e8ef5426a648b74451fcb",
+      "bytes": 2029
     },
     {
       "title": "Ontwerpend leren/Technologie",

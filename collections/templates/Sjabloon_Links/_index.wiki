@@ -1,6 +1,8 @@
-{{#IfEq:{{PAGENAME}}|{{ROOTPAGENAME}}
-|<!-- ja; doe niets -->
-|<div class="noprint"><br style="clear: left;">
+{{#IfEq:{{SUBPAGENAME}}|Printversie<!--                   is printversie?      -->
+ |<!--                                                      ja; doe niets      -->
+ |{{#IfEq:{{PAGENAME}}|{{ROOTPAGENAME}}<!--                 nee; is voorblad?  -->
+   |<!--                                                      ja; doe niets    -->
+   |<div class="noprint"><br style="clear: left;"><!--        nee; toon inhoud -->
 <br>
 <span style="font-size: larger;">&nbsp;'''&larr;'''</span> [[{{ROOTPAGENAME}}]]<!--
 
@@ -28,10 +30,25 @@ Inhoudsopgave:
 -->{{#IfExist:{{ROOTPAGENAME}}/Inhoudsopgave|<span style="font-size: larger;">&nbsp; '''&middot;''' </span>[[{{ROOTPAGENAME}}/Inhoudsopgave|Inhoudsopgave]]}}<!--
 
 Woordenlijst:
--->{{#IfExist:{{ROOTPAGENAME}}/Woordenlijst|<span style="font-size: larger;">&nbsp; '''&middot;''' </span>[[{{ROOTPAGENAME}}/Woordenlijst|Woordenlijst]]}}<!--
+-->{{#IfExist:{{ROOTPAGENAME}}/Woordenlijsten<!--
+  -->|<span style="font-size: larger;">&nbsp; '''&middot;''' </span>[[{{ROOTPAGENAME}}/Woordenlijsten|Woordenlijsten]]<!--
+  -->|{{#IfExist:{{ROOTPAGENAME}}/Woordenlijst<!--
+    -->|<span style="font-size: larger;">&nbsp; '''&middot;''' </span>[[{{ROOTPAGENAME}}/Woordenlijst|Woordenlijst]]<!--
+  -->}}<!--
+-->}}<!--
 
---></div>}}<noinclude>
+Kookboek, Recepten en Ingrediënten:
+-->{{#IfEq:{{ROOTPAGENAME}}|Kookboek<!--
+  -->|<span style="font-size: larger;">&nbsp; '''&uarr;''' </span>[[{{ROOTPAGENAME}}/Recepten|Recepten]]<!--
+  --><span style="font-size: larger;">&nbsp; '''&uarr;''' </span>[[{{ROOTPAGENAME}}/Ingrediënten|Ingrediënten]]<!--
+-->}}<!--
+
+--></div>}}}}<noinclude>
 ----
+;Gebruik
+:Op subpagina's van een boek
+
+;Resultaat
 :Geeft links naar:
 :*de voorpagina van een boek,
 :*de eerste hogere pagina (als deze aanwezig is),
@@ -39,12 +56,15 @@ Woordenlijst:
 :*de subpagina "(boek)/Voorwoord" (als deze aanwezig is),
 :*de subpagina "(boek)/Index" (als deze aanwezig is), 
 :*de subpagina "(boek)/Inhoud" (als deze aanwezig is),
-:*de subpagina "(boek)/Inhoudsopgave" (als deze aanwezig is) en
-:*de subpagina "(boek)/Woordenlijst" (als deze aanwezig is).
+:*de subpagina "(boek)/Inhoudsopgave" (als deze aanwezig is),
+:*een van de subpagina's "(boek)/Woordenlijst" of "(boek)/Woordenlijsten" (als deze aanwezig is) en
+:*de subpagina's "Kookboek/Recepten" en "Kookboek/Ingrediënten" (alleen op subpagina's van "Kookboek").
 
 :Bedoeld om onderaan de pagina geplaatst te worden op hoofdstukken en delen daarvan, maar boven evt. navigatiesjablonen.
+:*Werkt niet op de titelpagina van een boek.
+:*Wordt verborgen op pagina's waarvan de titel eindigt op "/Printversie".
 :Vooral voor boeken die te weinig hoofdstukken bevatten om een index- of navigatiesjabloon te rechtvaardigen.
 :Bijkomend voordeel is dat door het toevoegen van minstens één wikilink op pagina's in de hoofdnaamruimte deze meetelt als ''inhoudelijke pagina'', wat de [[m:Wikibooks/Table/nl|statistieken]] ten goede komt.
 
-[[Categorie:Sjablonen]]<!--voorlopig-->
+[[Categorie:Sjablonen navigatie]]
 </noinclude>

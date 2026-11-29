@@ -342,4 +342,8 @@ Een school die minimaal drie Jij de Projecten heeft geïmplementeerd, die worden
 * '''Documentatie''' : Het entreprenasium en andere speciale zorg voor ondernemende leerlingen is opgenomen op de website, in de schoolgids, schoolplan, zorgplan en andere documenten waaruit blijkt dat de school het entreprenasium structureel heeft ingebed in de organisatie.
 * '''Programma''' : Het gedeelte van het programma van entreprenasiasten dat specifiek voor hen is ingericht en de gerealiseerde ondernemingen en (Jij de Projecten).
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Entreprenasium ; https://www.bijbrengen.nl/entreprenasium/ ; Stichting Bijbrengen ; Projectpagina over ondernemend leren en het Entreprenasium.
+ | website ; EntreComp ; https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/entrecomp-entrepreneurship-competence-framework_en ; Europese Commissie ; Europees referentiekader voor ondernemende competenties.
+}}

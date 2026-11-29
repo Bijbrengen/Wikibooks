@@ -14,7 +14,6 @@ Objectgeoriënteerd onderwijs is een hulpmiddel voor de docent om de kloof tusse
 Het moderne onderwijs verdient een brede benadering. De vraagstelling is immers complex. Invalshoeken bieden alleen deelantwoorden. De oplossing is het succesvol samenvoegen. Dit proces heet eclectisch onderwijs. Eclectisch betekent “het best kiezend uit”. Het leren van de mens is het onderwerp. Het object van studie is de mens. Zijn persoonlijke wereld bepaalt zijn leren. Gekeken wordt naar zijn denken, voelen en ervaren. 
 
 === Denkstrategieën ===
-
 In Eclectisch denkonderwijs wordt denken gezien als de manier waarop we met onze ervaringen en gevoelens omgaan. Door ons natuurlijk denken bewust te maken zorgen we dat deze doelmatiger wordt. Dit natuurlijk denken is de krachtigste methode om problemen aan te pakken en effectief gebruik te maken van de informatie waarover we beschikken. Het model zal eerst het natuurlijk denken (object-georiënteerd) behandelen, waarna we deze gaan toepassen op probleemsituaties.
 
 Object-georiënteerd onderwijs gaat uit van aan de mens eigen denkstrategieën waarmee men met de complexe wereld omgaat. Deze complexe wereld kunnen we vanuit ons denken, gevoel en ervaring begrijpen. We kunnen begrijpen waarom de lucht blauw is, waarom we ons vrij voelen als we naar een mooie helder blauwe lucht kijken of waarom we moeten ademen. Om deze scheiding voor de leerling zichtbaar te maken is het nodig bij het waarnemen van een situatie altijd te beginnen met deze drie blikken op de wereld. Daarna kan men de een bril opzetten die voor de situatie van toepassing is. Een lerares zal vanuit een ander perspectief naar spelende kinderen kijken dan de schoolarts of de ouders. Met andere woorden men ziet wat men wil zien.
@@ -28,7 +27,6 @@ Objecten zijn concrete onderdelen van onze denkbeelden. Objecten kunnen daarom v
 Als we objecten benoemen dan doen we dit op grond van de eigenschappen die een object bezit. Alleen al met de unieke invulling van de eigenschap vorm kunnen we een auto herkennen. Sommige mensen kunnen zelfs uit de vorm het merk vaststellen. Dit voorbeeld illustreert niet alleen hoe we objecten classificeren en daarmee benoemen, maar ook dat we hiervoor in het algemeen slechts enkele eigenschappen hoeven waar te nemen. Sommige eigenschappen zeggen meer over het object dan andere. Deze eigenschappen geven meer detailinformatie dan andere. Over anders gezegd deze eigenschappen kunnen sterk geassocieerd worden met andere eigenschappen. Elementaire eigenschappen zijn eigenschappen die niet geassocieerd met andere kunnen worden.
 
 === Structuur ===
-
 Objecten zijn op hun beurt weer opgebouwd uit samenstellende delen (componenten). Een auto bestaat bijvoorbeeld uit een carrosserie, wielen, interieur en een motor. Wederom geldt dat we slechts enkele samenstellende delen hoeven te noemen om een auto te kunnen herkennen.
 Er zijn dus twee manier om objecten te structureren. We kunnen kijken naar de opbouw van een object, naar de opbouw van zijn sub-objecten etc. We maken dan een assemblagestructuur. Een ander manier is het object in te delen in groepen. Een object kan zelf worden gespecialiseerd en dus als een generalisatie voor andere objecten dienen. Een object is zelf ook weer een specialisatie van een generalisatie. Zo ontstaat een classificatiestructuur. Het object aan de top van zo'n structuur noemen we een elementair object.
 
@@ -80,7 +78,6 @@ Het objectgeoriënteerd onderwijs ontleent methoden uit de volgende onderwijsvor
 * Adaptief onderwijs
 
 === Doel ===
-
 Doel is een methodisch handelen aan te leren die leidt tot objectgeoriënteerd onderwijs. Kenmerken van methodisch handelen zijn doelgerichtheid, bewustheid, systematiek en procesmatigheid. Doelgerichtheid vraagt om een concrete voorstelling van de gewenste onderwijspraktijk. Het model samen met de opzet van een objectgeoriënteerd curriculum geeft deze voorstelling. De methode beschrijft een bewuste, systematische en procesmatige aanpak. Deze is aan te leren door voorbeelden te bestuderen en oefeningen te doen. In dit hoofdstuk wordt eerst een beschrijving van het objectgeoriënteerd onderwijsmodel, methode en de opzet van een curriculum gegeven. In de daaropvolgende paragrafen worden voorbeelden en oefeningen gepresenteerd.
 
 Het objectgeoriënteerde model geeft een vereenvoudigde weergave van het menselijk denken dat op zichzelf niet goed onderzoekbaar is. De basis in het object-georiënteerd model worden gevormd door objecten. Objecten zijn concrete onderdelen van onze denk-, gevoelens- en ervaringsbeelden. Objecten kunnen daarom van alles zijn. De onbewuste associatie die we bij de term object hebben geeft de beste voorstelling van zaken. Voor het modelleren dienen we echter deze associatie en de manier waarmee we met objecten omgaan, bewust te maken. De woorden die we hiervoor gaan gebruiken zijn nooit zo krachtig als de intuïtieve interpretatie die men hierbij al heeft. Doel is niet om de onbewuste interpretatie door een beschrijving te vervangen (methodisering). Doel is alleen het modelleren. Het resultaat is opgenomen in de paragraaf model.
@@ -90,12 +87,11 @@ De methode moet aangeven hoe we de bevindingen uit het model kunnen gebruiken om
 Een methode die alleen gericht is op het denken, en daarin met name de analysevaardigheden uitdiept, zal binnen het onderwijs weinig zoden aan de dijk zetten. Een geïntegreerde methode waarbij naast het denken ook plaats is voor gevoelens en handelen en met name de integratie met elkaar, zal effectief kunnen zijn. Daarnaast dient deze integratie te worden uitgebreid zodat ook een samenhang ontstaat met onderwijsdoelstellingen en de onderwijspraktijk. In de opzet zal worden aangegeven hoe deze integratie gestalte kan krijgen.
 
 === Analyse ===
-
-De methode is gericht op het gestructureerd analyseren en oplossen van problemen. Aangezien een [[Leren leren/Doel|leerdoel]] altijd kan worden vertaald als een probleem, kan de methode in elke leersituatie worden toegepast. Het stappenplan dat in het model wordt beschreven sluit aan bij de onbewuste wijze waarmee mensen met problemen omgaan. Het dynamische en creatief aspect van probleemprocessen is daarin erg belangrijk. De object-georiënteerde methode probeert dit proces bewust te maken. Het model beschrijft alleen in detail hoe de analysefase geschiedt; de methode sluit hierbij aan. Voor de andere stappen wordt  beschreven hoe deze activiteiten inzichtelijk kunnen worden gemaakt met name door het reflecteren te stimuleren.
+De methode is gericht op het gestructureerd analyseren en oplossen van problemen. Aangezien een [[Leren leren/Opbrengst|leerdoel]] altijd kan worden vertaald als een probleem, kan de methode in elke leersituatie worden toegepast. Het stappenplan dat in het model wordt beschreven sluit aan bij de onbewuste wijze waarmee mensen met problemen omgaan. Het dynamische en creatief aspect van probleemprocessen is daarin erg belangrijk. De object-georiënteerde methode probeert dit proces bewust te maken. Het model beschrijft alleen in detail hoe de analysefase geschiedt; de methode sluit hierbij aan. Voor de andere stappen wordt  beschreven hoe deze activiteiten inzichtelijk kunnen worden gemaakt met name door het reflecteren te stimuleren.
 
 Om tot een object-georiënteerde analyse van het probleem te komen zijn een aantal stappen nodig. Bij elke stap worden keuzes genomen, keuzes die bepalen of het probleem op de gewenste wijze wordt aangepakt. De docent dient al deze alternatieven te behandelen en tegen elkaar af te wegen. Het moet voor de leerling duidelijk worden waarom de gekozen weg het beste alternatief is.
 
-{| class="prettytable" width="100%"
+{| class="wikitable" width="100%"
 ! Onderdeel
 ! Stap
 |-
@@ -128,7 +124,7 @@ Elk curriculum zal één of meerdere leerdoelen moeten bereiken. De eerste stap 
 
 Het werken met onderwerpen aansluitend bij de interesses en gepresenteerd op een objectgeoriënteerde manier vraagt om een aanpassing van de klassieke indeling van het examen curriculum. Deze aanpassing menen wij het best te kunnen weergeven via het curriculum V-model. De rechterkant geeft een mogelijk onderwerpstructuur van het curriculum weer.
 
-{| class="prettytable" width="85%" border="0"
+{| class="wikitable" width="85%" border="0"
 ! colspan="5" style="text-align:left;width:40%" | Examen
 |
 ! colspan="5" style="text-align:right;width:40%;" | Curriculum
@@ -172,7 +168,7 @@ Het werken met onderwerpen aansluitend bij de interesses en gepresenteerd op een
 
 Zonder een vertaling naar interesse en alledaagse onderwerpen zou een objectgeoriënteerd natuurkunde curriculum bijvoorbeeld er als volgt uit komen te zien:
 
-{| class="prettytable" width="100%"
+{| class="wikitable" width="100%"
 |-
 | style="text-align:center;width:30%;" |  Natuurkunde
 | style="text-align:center;width:30%;" | Historie
@@ -225,7 +221,6 @@ Zonder een vertaling naar interesse en alledaagse onderwerpen zou een objectgeor
 Na het bepalen van een geschikt onderwerp volgt het kiezen van situaties en invalshoeken. Mensen hebben vaak een voorkeur voor een maatschappelijke, een emancipatorische, een theoretische, een technische of een toepassingsgerichte benadering van een situatie. Elke situatie zou eerst vanuit al deze benaderingen dienen te worden beschouwd. Dan kan aan de situatie een probleem gekoppeld worden. Op deze manier wordt de methode van probleemgestuurd leren geïntegreerd. Na het koppelen van een probleem dient een voor het probleem meest relevante invalshoek(en) te worden gekozen. Vervolgens kan het probleem volgens de objectgeoriënteerde methode worden aangepakt. Daarbij moet het curriculum veel verder uitgediept worden dan noodzakelijk en is het verstandig technieken en formules tot het laatst bewaren.
 
 === Appel ===
-
 ''De appel valt ver van de boom''
 
 Stel we hebben de volgende vraag. Een appel valt uit een boom. Hoe lang doet hij erover de grond te raken?

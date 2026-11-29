@@ -1,8 +1,8 @@
 {{Opmaak}}
 == Concept ==
-Onderzoekend leren is een methode van [[vrij leren]] die vooral past bij de lerende met een betekenisgerichte [[leerstijl]].
+Onderzoekend leren is een methode van [[vrij leren]] die vooral past bij de lerende met een betekenisgerichte [[Leren leren/Stijl]].
 
-Bij onderzoekend leren gaat het om een manier van kijken naar en benaderen van de wereld. Het stellen van vragen over situaties, voorwerpen,verschijnselen, organismen of gebeurtenissen en het voorspellen en ontdekken van antwoorden daarop. <ref>Harlen, W. (2006). Teaching, Learning & Assessing Science 5 – 12. Fourth Edition. London:
+Bij onderzoekend leren gaat het om een manier van kijken naar en benaderen van de wereld. Het stellen van vragen over situaties, voorwerpen,verschijnselen, organismen of gebeurtenissen en het voorspellen en ontdekken van antwoorden daarop.&nbsp;<ref>Harlen, W. (2006). Teaching, Learning & Assessing Science 5 – 12. Fourth Edition. London:
 SAGE Publications.</ref> De wetenschappelijke houding van iets willen weten, begrijpen , bedenken, delen, bereiken of ergens kritisch op willen zijn.&nbsp;<ref>Rijst, R.M. van der, Driel, J.H. van, Kijne, J.W., & Verloop, N. (2007, August). Scientific research dispositions in research, teaching and learning. In J.H. van Driel (chair), University teachers' conceptions of relations between teaching and disciplinary research. Symposium conducted at the biennial meeting of the European Association of Research in Learning and Instruction, Budapest, Hungary.</ref> 
 
 Het gaat niet om uitroeptekens - zoals gebruikelijk in het reguliere onderwijs - maar om vraagtekens bij alles te stellen; een wetenschappelijke houding. Het gaat om zelf betekenis te geven aan eigen ontdekkingen. Vanuit de natuurlijke verwondering en nieuwsgierigheid van kinderen, of eigenlijk bij alle mensen als dat niet inmiddels door onderwijs is afgeleerd, de wereld verkennen. Onderzoekend leren sluit aan bij de fantasie-wereld waarin kinderen leven en die de basis is voor creatie en productie. Innovatief zijn is waar kunstmatige intelligentie mensen niet spoedig zal overtreffen en daarom zo van waarde is voor jonge mensen om een plek te bemachtigen in de toekomstige samenleving. Omdat ieder mens uniek is, betekent creatief zijn vooral jezelf leren kennen op persoonlijk vlak en wat je wilt betekenen voor de ander.
@@ -19,4 +19,8 @@ onderwijsvormen. Enschede: SLO.</ref>, portfolio's of rubrics.&nbsp;<ref>Kerkhof
 Onderzoekend leren wordt vaak gecombineerd met [[ontwerpend leren]] - Onderzoekend en Ontwerpend Leren (OOL) - waardoor deze stijl van leren als productief kan worden gezien. Ontwerpend leren impliceert dat de lerende zelf een oplossing voor de eigen vragen en uitdagingen ontwerpt of maakt. En als het vragen stellen leidt tot een eigen (kennis)creatie die aan de samenleving wordt toegevoegd (innovatie), dan is er sprake van [[ondernemend leren]]. Onderzoekend leren ontwikkelt en vraagt abstract denken en metacognitieve vaardigheden. Ontwerpend leren doet een beroep op praktische vaardigheden.
 <references />
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerbox ; https://www.leerbox.nl/ ; Leerbox ; Aanbieder van thematische materialen voor ontdekken en leren in het basisonderwijs.
+ | website ; Onderzoeken en ontwerpen ; https://www.slo.nl/thema/meer/wetenschap/componenten/onderzoeken/ ; SLO ; Achtergrond over onderzoekend en ontwerpend leren in het onderwijs.
+}}

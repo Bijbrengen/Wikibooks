@@ -1,6 +1,6 @@
 # Acceptance and commitment therapy
 
-Opgehaald: 2026-11-09T18:38:16.483522+00:00
+Opgehaald: 2026-11-29T05:20:22.825495+00:00
 
 - [Acceptance and commitment therapy](_module.wiki)
 - [Acceptance and commitment therapy/Concept](Concept.wiki)

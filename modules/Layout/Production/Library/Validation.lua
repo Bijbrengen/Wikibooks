@@ -1,4 +1,4 @@
-﻿local valid = {}
+local valid = {}
 
 -- Only allow 6-digit hexadecimal color codes
 function valid.color( hexcode )
@@ -8,9 +8,9 @@ function valid.color( hexcode )
 end
 
 function valid.mediafile( logo )
-	if not valid.text( logo ) then return false; end
+	if type(logo) ~= "string" or logo == "" or logo:match('^%s*$') then return false; end
     local file_extension = logo:match('^.+%.(%a+)$');
-    if not valid.text( file_extension ) then return false; end
+    if type(file_extension) ~= "string" or file_extension == "" or file_extension:match('^%s*$') then return false; end
     file_extension = string.lower( file_extension );
     if     file_extension == 'jpg' 
         or file_extension == 'jpeg'
@@ -27,11 +27,11 @@ end
 
 -- Check if pagename fulfills the rules for a page title as described on https://www.mediawiki.org/wiki/Manual:Page_title
 function valid.title( pagename ) -- :boolean
-	if not pagename or type( pagename ) ~= "string" or pagename == "" or string.sub( pagename, 1, 1) == ":" then return false; end
+	if not pagename or type( pagename ) ~= "string" or pagename == "" or string.sub( pagename, 1, 1) == ":" or string.sub( pagename, 1, 1) == "." then return false; end
 	-- Enhance strict rules on pagename beyond that of title.new will allow.
-    local special_characters = {",", "#", "(", ")", ".", "+", "&"};
+    local special_characters = {"#", "+", ",", "(", ")", "&", "~", "%"};
     for i = 1, #special_characters do
-        if string.find( pagename, "%" .. special_characters[i]) ~= nil then
+        if string.find( pagename, special_characters[i], 1, true) ~= nil then
             return false;
         end
     end

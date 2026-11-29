@@ -1,4 +1,4 @@
-﻿-- All Scribunto libraries are located in the global table mw.
+-- All Scribunto libraries are located in the global table mw.
 -- All variables of this module should be explicitly scoped as a local variable.
 -- However this is not as STRICT as we think.
 -- When you have a table in Lua and you create a reference to that table, you're essentially creating a "shared" access to the same table.
@@ -39,7 +39,7 @@ function layout.main( frame, environment )
     local interface = CFG.INCLUDE( environment, "interface" );
 
     -- The interface receives the frame, the configuration data and the environment as input and returns always a valid response
-	return "<pre>" .. interface.main( frame, CFG, environment ) .. "</pre>";
+	return interface.main( frame, CFG, environment );
 end
 
 -- Loads the production environment. This environment is the actual used and tested functionality of the Module:Layout.

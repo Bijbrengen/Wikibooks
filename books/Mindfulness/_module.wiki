@@ -11,3 +11,5 @@
 | Collectie = Zelftherapie
 | Onderdeel = Concept, Onderwijs, MBSR, Kabat-Zinn, MBCT, Karma, Interzijn, Lucide droom, Schaken
 }}
+
+[[Categorie:Psychologie]]

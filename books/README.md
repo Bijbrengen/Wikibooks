@@ -29,13 +29,14 @@ Met `--exact` worden alleen de titels uit de lijst opgehaald. Zonder die optie w
 | Learngames | 7 | [Open](Learngames/_index.md) |
 | Leerattractie | 5 | [Open](Leerattractie/_index.md) |
 | Leerbroedplaats | 5 | [Open](Leerbroedplaats/_index.md) |
+| Leerdoel | 8 | [Open](Leerdoel/_index.md) |
 | Leerparadijs | 5 | [Open](Leerparadijs/_index.md) |
 | Leerpret | 2 | [Open](Leerpret/_index.md) |
 | Leerpretpark | 1 | [Open](Leerpretpark/_index.md) |
-| Leerstijl | 1 | [Open](Leerstijl/_index.md) |
+| Leerstijl | 8 | [Open](Leerstijl/_index.md) |
 | Leertaal | 16 | [Open](Leertaal/_index.md) |
-| Leren | 3 | [Open](Leren/_index.md) |
-| Leren leren | 9 | [Open](Leren%20leren/_index.md) |
+| Leren | 1 | [Open](Leren/_index.md) |
+| Leren leren | 8 | [Open](Leren%20leren/_index.md) |
 | Meditatie | 9 | [Open](Meditatie/_index.md) |
 | Mindfulness | 10 | [Open](Mindfulness/_index.md) |
 | Model leren | 5 | [Open](Model%20leren/_index.md) |

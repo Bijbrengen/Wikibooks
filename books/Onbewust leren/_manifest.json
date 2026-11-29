@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Onbewust%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Onbewust leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 4,
   "pages": [
     {
@@ -10,26 +10,26 @@
       "file": "_module.wiki",
       "pageid": 40228,
       "contentmodel": "wikitext",
-      "revid": 424681,
-      "parentid": 424032,
-      "timestamp": "2026-04-27T13:11:32Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "1b7b5c6b14f80d397d81182beafc9a63d8407d97",
-      "bytes": 882
+      "revid": 433303,
+      "parentid": 424681,
+      "timestamp": "2026-11-19T13:15:34Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "3bb1bd96ae1bf87565c281f22a2954d3ecc387cd",
+      "bytes": 907
     },
     {
       "title": "Onbewust leren/Onbewust",
       "file": "Onbewust.wiki",
       "pageid": 40229,
       "contentmodel": "wikitext",
-      "revid": 424499,
-      "parentid": 424335,
-      "timestamp": "2026-04-26T18:01:30Z",
-      "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "b0f63a4dd153c327469cc48a6e4d7f55d88ace0f",
-      "bytes": 11141
+      "revid": 434270,
+      "parentid": 424499,
+      "timestamp": "2026-11-28T23:26:41Z",
+      "user": "Erik Baas",
+      "comment": "",
+      "sha1": "568e1d0924edddc9e98ce89753b32303f861af1b",
+      "bytes": 11254
     },
     {
       "title": "Onbewust leren/Welbewust",

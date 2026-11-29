@@ -1,6 +1,10 @@
-﻿local markup= {}
+local markup= {}
 
 function markup.click_with_link( size, link, image)
+    size = tostring(size or "100px")
+    link = tostring(link or "Ontbrekende_Link")
+    image = tostring(image or "Ontbrekende_Afbeelding.jpg")
+    
     local div_outer = mw.html.create('div')
         :css('position', 'relative')
         :css('height', size)

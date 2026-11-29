@@ -54,3 +54,13 @@ Een paar gespiegeld modules verwijzen nog naar oude namen, bijvoorbeeld
 `Module:Layout/Configuration` en `Module:Layout/Production/Library/Test`. De harness aliaset die
 lokaal naar de huidige productievarianten. De statische test houdt deze lijst expliciet bij, zodat
 we later gericht kunnen opschonen.
+
+## Boekcategorie
+
+Als LuaTeX beschikbaar is, controleer je beide spiegels van Book en Series met de echte categorisatiecode en gesimuleerde paginatitels:
+
+```sh
+luatex --luaonly modules/Layout/tests/test_boekcategorie.lua
+```
+
+Deze test dekt hoofdnaamruimte, hoofdstukken, printversies, sjabloon- en gebruikerspagina’s. Voor de voorwaarde in `Sjabloon:Opmaak` is daarnaast een MediaWiki-expansie nodig.

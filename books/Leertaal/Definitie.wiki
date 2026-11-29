@@ -48,7 +48,6 @@ WITH RESOURCE pers
 </pre>
 De exacte grammatica van namen, teksten, lijsten en getallen moet worden gespecificeerd voordat deze notatie uitvoerbaar is. Zie [[Leertaal/Voorbeeld|voorbeelden]] en [[Leertaal/Typen|typen]].
 
-
 == Leeruitspraak ==
 Een '''leeruitspraak''' verbindt vier onderdelen:
 

@@ -1,4 +1,4 @@
-﻿local progress = {};
+local progress = {};
 
 function progress.main( call )
 	local response = "";
@@ -45,13 +45,13 @@ function progress.svg( progress_string, size, call )
     end
 	local progress_number = tonumber( progress_string );
 	
-    if not progress_number    then return mw.ustring.format( call.message.PROGRESS.NOTHING, size ); end
-    if progress_number <   13 then return mw.ustring.format( call.message.PROGRESS.NOTHING, size ); end
-    if progress_number <   38 then return mw.ustring.format( call.message.PROGRESS.IO, size ); end
-    if progress_number <   63 then return mw.ustring.format( call.message.PROGRESS.RO, size ); end
-    if progress_number <   78 then return mw.ustring.format( call.message.PROGRESS.GO, size ); end
-    if progress_number <= 100 then return mw.ustring.format( call.message.PROGRESS.ZO, size ); end
-    return nothing;
+    if not progress_number    then return mw.ustring.format( call.message.PROGRESS.NOTHING, size, size ); end
+    if progress_number <   13 then return mw.ustring.format( call.message.PROGRESS.NOTHING, size, size ); end
+    if progress_number <   38 then return mw.ustring.format( call.message.PROGRESS.IO, size, size ); end
+    if progress_number <   63 then return mw.ustring.format( call.message.PROGRESS.RO, size, size ); end
+    if progress_number <   78 then return mw.ustring.format( call.message.PROGRESS.GO, size, size ); end
+    if progress_number <= 100 then return mw.ustring.format( call.message.PROGRESS.ZO, size, size ); end
+    return mw.ustring.format( call.message.PROGRESS.NOTHING, size, size );
 end
 
 return progress;

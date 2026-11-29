@@ -2,8 +2,8 @@
 | Titel = Learngames
 | Object = Boek
 | Bron = Icon Toylearning.png
-| Definitie = '''Learngames''' is de Engelse term voor [[Leergame|leergames]].
-| Beschrijving = '''Learngames''' gaat om innovatieve leerprocessen die worden bereikt door [[Speels leren|spelenderwijs te leren]].<br>'''Toylearning''' of speelgoed leren is [[Ondernemend leren|“ondernemenderwijs leren”]] met behulp van speelgoed binnen deze [[Leergame|leergames]] (een variant bedacht door [[w:Henk_Roelofs|Henk Roelofs]]).
+| Definitie = '''Learngames''' is de Engelse term voor [[Speels leren/Leergames|leergames]].
+| Beschrijving = '''Learngames''' gaat om innovatieve leerprocessen die worden bereikt door [[Speels leren|spelenderwijs te leren]].<br>'''Toylearning''' of speelgoed leren is [[Ondernemend leren|“ondernemenderwijs leren”]] met behulp van speelgoed binnen deze [[Speels leren/Leergames|leergames]] (een variant bedacht door {{Wp|Henk_Roelofs|Henk Roelofs}}).
 | Formaat = html
 | Voortgang = 100
 | Support = Signaleer

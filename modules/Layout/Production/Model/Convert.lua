@@ -1,4 +1,4 @@
-﻿local convert = {};
+local convert = {};
 
 -- This function converts a hexadecimal code to r, g, b
 function convert.hex_to_rgb( hex )
@@ -15,10 +15,10 @@ function convert.date_to_age( call )
 	local startdate = call.unnamed[1];
 	local enddate   = call.unnamed[2];
 
-	if not type( startdate ) == "string" or #startdate < 8 then return ""; end
+	if type( startdate ) ~= "string" or #startdate < 8 then return ""; end
     local startday, startmonth, startyear = string.gmatch( startdate, "(%d+)-(%d+)-(%d+)")();
 
-	if not type( enddate ) == "string" or #enddate < 8 then enddate = mw.language.getContentLanguage():formatDate("d-m-Y"); end
+	if type( enddate ) ~= "string" or #enddate < 8 then enddate = mw.language.getContentLanguage():formatDate("d-m-Y"); end
     local endday, endmonth, endyear   = string.gmatch( enddate, "(%d+)-(%d+)-(%d+)")();
 
     -- Make sure day, month and year are numbers

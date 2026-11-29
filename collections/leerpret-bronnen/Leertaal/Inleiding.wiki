@@ -18,7 +18,6 @@ Een formele beschrijving kan verschillen in interpretatie verkleinen. Zij bewijs
 == Leesroute ==
 Begin bij [[Leertaal/Vrijheid|vrijheid]], [[Leertaal/Inleiding#Architectuur|architectuur]] en [[Leertaal/Definitie#Leeruitspraak|de leeruitspraak]]. De hoofdstukken over [[Leertaal/Typen#Leeractor|actor]], [[Leertaal/Leren#Leeractie|actie]], [[Leertaal/Leerbox#Leerobject|object]] en [[Leertaal/Vrijheid#Leercontext|context]] beschrijven een mogelijk begrippenmodel. [[Leertaal/Logica#Grondslagen|Grondslagen]] maakt de aannamen zichtbaar. De technische hoofdstukken behandelen verwerking, conversie en toetsing. De verschillende modellen en schrijfwijzen zijn illustraties; zij vormen samen niet automatisch één vastgestelde of geïmplementeerde standaard.
 
-
 == Architectuur ==
 Een '''leertaal''' beschrijft leerprocessen met een beperkt aantal begrippen en expliciete afspraken over hun samenhang. Een dergelijke beschrijving kan zowel door mensen als door software worden gelezen. Het onderstaande model neemt het perspectief van de lerende als uitgangspunt. Het onderscheidt beschrijven, onderbouwen, uitvoeren en registreren.
 

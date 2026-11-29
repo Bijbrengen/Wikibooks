@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Zelftherapie",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Zelftherapie",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 1,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 43362,
       "contentmodel": "wikitext",
-      "revid": 424700,
-      "parentid": 424127,
-      "timestamp": "2026-04-27T13:18:20Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "c62943e0ea95949cafc52b9a4132b63a6188c5f3",
-      "bytes": 2506
+      "revid": 432357,
+      "parentid": 424700,
+      "timestamp": "2026-11-10T11:45:49Z",
+      "user": "JopkeB",
+      "comment": "Categorieën toegevoegd",
+      "sha1": "c03986fe3a7e045d0b4641e7359b8611d20b49eb",
+      "bytes": 2533
     }
   ]
 }

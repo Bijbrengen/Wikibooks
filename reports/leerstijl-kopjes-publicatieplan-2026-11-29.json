@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Leerstijl/Inleiding",
+    "file": "books/Leerstijl/Inleiding.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434334,
+    "sha256": "f0acd2218d0f8170d0afe13e9931f7a7ce5be1c01dda7ba9f0dd9266c347d487"
+  },
+  {
+    "title": "Leerstijl/Begrippen",
+    "file": "books/Leerstijl/Begrippen.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434335,
+    "sha256": "113d88457a8a4648062b83230de79368a5da2cfbf8b0f285bed584d233c4d489"
+  },
+  {
+    "title": "Leerstijl/Modellen",
+    "file": "books/Leerstijl/Modellen.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434336,
+    "sha256": "149cab418306e9a87345ea123313cc53653d482829792611529e5a58651b46d4"
+  },
+  {
+    "title": "Leerstijl/Leerstrategieën",
+    "file": "books/Leerstijl/Leerstrategieën.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434337,
+    "sha256": "db0d6b54b3f6deb72b0fd0b707a6ed3f552f818a4fc5e8ac12e5432b7a3a0be4"
+  },
+  {
+    "title": "Leerstijl/Leercontext",
+    "file": "books/Leerstijl/Leercontext.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434338,
+    "sha256": "04e1d2c29af4753f230e9b7325aa6038e0eb5f385a0cb90dfbabed6958414762"
+  },
+  {
+    "title": "Leerstijl/Onderzoek",
+    "file": "books/Leerstijl/Onderzoek.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434339,
+    "sha256": "51eb336766167fab1634e9081fb696dc71a4fee88ed02f16eeab9d38182694f8"
+  },
+  {
+    "title": "Leerstijl/Praktijk",
+    "file": "books/Leerstijl/Praktijk.wiki",
+    "summary": "Paragraafkoppen verduidelijkt en teruggebracht tot één woord",
+    "baserevid": 434340,
+    "sha256": "20513218f153de3018075e1e0943a7293fbfdd6bcbb5cd460687f8af5a76bef0"
+  }
+]

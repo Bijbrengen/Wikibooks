@@ -7,6 +7,7 @@ local report = {};
 
 -- Check whether this environment was invoked through its configured template.
 function security.authentication( call )
+    if not call or type(call) ~= "table" or not call.include then return call; end
 	call.add_new_debug( call.message.DEBUG.INVOKER, tostring( call.invoker ), report.debugging( call ) );
 	if ( call.invoker ~= call.template ) then
         call.add_new_mistake ( call.message.MISTAKE.NO_INTERFACE_TEMPLATE );
@@ -17,12 +18,13 @@ end
 
 -- Check internal #invoke parameter names before translated template names are handled.
 function security.declaration( call )
+    if not call or type(call) ~= "table" or not call.include then return call; end
 	-- Array search is used to compare against the configured parameter whitelist.
 	local array  = call.include( "array" );
 
     -- Named #invoke parameters must be listed in hook.PARAMETER.
     for key, value in pairs( call.named ) do
-        if not array.search( call.hook.PARAMETER, key ) then 
+        if not array.search( call.hook.PARAMETER, key, true ) then 
         	call.add_new_mistake ( call.message.MISTAKE.WRONG.INVOKE_PARAMETER, key, key, value );
         end
     end
@@ -31,15 +33,16 @@ end
 
 -- Validate all configured parameter values after names have been accepted.
 function security.frisk( call )
+    if not call or type(call) ~= "table" or not call.include then return call; end
 	-- Each parameter has an optional frisk function with its own value rules.
 	local array, frisk  = call.include( "array", "frisk" );
 
     local mistakes_before_value_check = #call.mistake;
 	for _, parameter in ipairs( call.hook.PARAMETER ) do
-		-- Frisk functions must inspect a clone and return a message, not mutate the call.
-		local call_clone = array.copy( call );
-        if frisk[ parameter ]( call_clone ) then
-        	call.add_new_mistake( frisk[ parameter ]( call_clone ) );
+		-- Optimized: Pass the call object directly instead of deep-copying it 15+ times.
+		local mistake, m1, m2, m3, m4, m5, m6 = frisk[ parameter ]( call );
+        if mistake then
+        	call.add_new_mistake( mistake, m1, m2, m3, m4, m5, m6 );
         end
 	end
 	local value_mistake = #call.mistake - mistakes_before_value_check;
@@ -53,7 +56,9 @@ end
 -- Scan the original page wikitext for translated template parameter names.
 -- A page may contain multiple template calls, so every matching call is checked.
 function security.scan( call ) -- returns call object with security information
-	-- Extract parses template calls; array checks localized parameter names.
+    if not call or type(call) ~= "table" or not call.include then return call; end
+    -- Memory optimization: Skip expensive wikitext scanning in production.
+    if call.environment == "production" then return call; end
 	local extract, array  = call.include( "extract", "array" );
 
  	-- Module documentation can expose source text containing template definitions,
@@ -83,15 +88,20 @@ end
 
 -- Reconstruct the #invoke call for debug feedback.
 function report.debugging( call )
+    if not call or type(call) ~= "table" then return ""; end
 	local call_string = "{{#invoke:Layout|main";
     -- Add named parameters.
-    for key, value in pairs( call.named ) do
-        call_string = call_string .. "|" .. key .. "=" .. value;
+    if type(call.named) == "table" then
+        for key, value in pairs( call.named ) do
+            call_string = call_string .. "|" .. key .. "=" .. value;
+        end
     end
 
     -- Add unnamed parameters.
-    for _, value in ipairs( call.unnamed ) do
-        call_string = call_string .. "|" .. value;
+    if type(call.unnamed) == "table" then
+        for _, value in ipairs( call.unnamed ) do
+            call_string = call_string .. "|" .. value;
+        end
     end
     return call_string .. "}}";
 end

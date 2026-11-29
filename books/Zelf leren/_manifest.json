@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Zelf%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Zelf leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 9,
   "pages": [
     {
@@ -101,13 +101,13 @@
       "file": "Zelfregie.wiki",
       "pageid": 43366,
       "contentmodel": "wikitext",
-      "revid": 423912,
-      "parentid": 423845,
-      "timestamp": "2026-04-24T16:42:54Z",
+      "revid": 434319,
+      "parentid": 423912,
+      "timestamp": "2026-11-29T05:48:50Z",
       "user": "BeeBringer",
-      "comment": "",
-      "sha1": "344fbe7981f17b6a47d8f05feec3544492481f76",
-      "bytes": 5283
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "8080c20e15ff5438a811ca5d64635237475aaf83",
+      "bytes": 5859
     },
     {
       "title": "Zelf leren/Zelfzorg",

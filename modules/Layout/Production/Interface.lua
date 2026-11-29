@@ -51,7 +51,7 @@ function interface.main( frame, CFG, environment )  -- : string
 	response.add( flight.feedback( call ) );
 	
 	-- The template receives plain wikitext.
-    return mw.text.trim( tostring( response.get() ) );
+    return "\n" .. mw.text.trim( tostring( response.get() ) ) .. "\n";
 end
 
 return interface;

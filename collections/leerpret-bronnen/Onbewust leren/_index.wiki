@@ -11,3 +11,5 @@
 | Collectie = Leren
 | Onderdeel = Onbewust, Zelfbewust, Welbewust, Leerstof
 }}
+
+[[Categorie:Onderwijs]]

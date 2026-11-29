@@ -790,4 +790,8 @@ De traditionele manier van toetsen kan tekortschieten in het beoordelen van onde
 
 In het geheel genomen, vraagt de rol van examinator binnen het entreprenasium om een breder perspectief op evaluatie en een dieper inzicht in zowel de academische als de ondernemende vaardigheden van de studenten. Het doel is om een leeromgeving te creëren waarin studenten worden gestimuleerd en beoordeeld op hun vermogen om innovatieve ideeën te genereren en te realiseren, en om waarde te creëren in een ondernemende context.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Entreprenasium ; https://www.bijbrengen.nl/entreprenasium/ ; Stichting Bijbrengen ; Projectpagina over ondernemend leren en het Entreprenasium.
+ | website ; Gepersonaliseerd leren ; https://www.onderwijskennis.nl/kennisbank/gepersonaliseerd-leren-regie-over-je-eigen-leren ; Onderwijskennis ; Uitleg over gepersonaliseerd en zelfregulerend leren.
+}}

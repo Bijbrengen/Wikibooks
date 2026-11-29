@@ -1,4 +1,4 @@
-﻿local series = {};
+local series = {};
 
 local private = {};
 
@@ -26,7 +26,11 @@ function series.main( call )
     	response = response .. category.link( call.message.CATEGORY.WIKIPEDIA_LINK_MISSING, call );
     end
     if call.content.wikijunior then response = response .. wikijunior.box( call ); end
-    return response;
+    return response .. series.categorize( call );
+end
+
+function series.categorize( call )
+    return call.content.categories or ""
 end
 
 return series;

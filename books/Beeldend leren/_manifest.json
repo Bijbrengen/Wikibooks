@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Beeldend%20leren",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Beeldend leren",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 11,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 40854,
       "contentmodel": "wikitext",
-      "revid": 424663,
-      "parentid": 424108,
-      "timestamp": "2026-04-27T12:26:47Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "b617d9cf334b91c7e3f835b2e3bd01139a5c612b",
-      "bytes": 903
+      "revid": 433301,
+      "parentid": 424663,
+      "timestamp": "2026-11-19T13:14:46Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "37ef5b4c5d7516ca84f11602501e5ce078e2ab92",
+      "bytes": 928
     },
     {
       "title": "Beeldend leren/De Celestijnse Belofte",

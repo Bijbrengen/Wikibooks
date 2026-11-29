@@ -24,7 +24,6 @@ Binnen zo'n model kan men onderzoeken of een methode voorwaarden veronderstelt, 
 
 In een eigen leerarchitectuur kan een centraal wortelobject optioneel zijn. De keuze voor een boom, netwerk of reeks hangt af van wat beschreven moet worden. Het vierdelige kernmodel en deze alternatieve onderwijsindeling vragen een expliciete vertaling wanneer ze samen worden gebruikt.
 
-
 == Leeractor ==
 Een '''leeractor''' is degene over wiens leren een uitspraak wordt gedaan. Het beschreven profiel omvat leerkenmerken en een toestand binnen een bepaalde situatie. Het is geen volledige persoonsbeschrijving of diagnose.
 
@@ -49,7 +48,7 @@ Een profiel kan meerdere typeringen combineren. De aanname is dat zulke combinat
 De vier actieve rollen kunnen worden bekeken vanuit twee contrasten: opbrengst tegenover ervaring en gemak tegenover uitdaging. De Verwerver zoekt dan opbrengst met gemak, de Veroveraar opbrengst via uitdaging, de Volger ervaring met houvast en de Verkenner ervaring via ontdekking. De Verlater vraagt een afzonderlijke interpretatie: niet-deelnemen is niet vanzelf een geringe hoeveelheid van een actieve rol.
 
 === Situatieafhankelijk ===
-Een actor kan in een wedstrijd graag grenzen verleggen en tijdens een informeel gesprek vooral meebewegen. Een [[Leerstijl|voorkeur]] wordt daarom niet als onveranderlijke eigenschap behandeld. Het profiel verwijst naar de beschreven [[Leertaal/Vrijheid#Leercontext|context]]. Omgeving en rol kunnen elkaar beïnvloeden.
+Een actor kan in een wedstrijd graag grenzen verleggen en tijdens een informeel gesprek vooral meebewegen. Een [[Leren leren/Stijl|voorkeur]] wordt daarom niet als onveranderlijke eigenschap behandeld. Het profiel verwijst naar de beschreven [[Leertaal/Vrijheid#Leercontext|context]]. Omgeving en rol kunnen elkaar beïnvloeden.
 
 === Toestand ===
 Naast typering kunnen drie ervaren kenmerken worden beschreven:

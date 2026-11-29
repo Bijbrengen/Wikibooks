@@ -23,14 +23,15 @@ function definition.box( definition, background_color )
         ['margin-top']    = '32px',
         ['margin-bottom'] = '32px',
         ['height']        = 'auto',
-        ['background']    = background_color,
+        ['background-color'] = background_color,
         ['color']         = 'black',
         ['border']        = '1px solid #ccc',
         ['box-shadow']    = '1px 1px 2px #fff inset, -1px -1px 2px #fff inset',
         ['border-radius'] = '3px/6px'
     });
 
-    local definition_text = mw.html.create('b');
+    local definition_text = mw.html.create('div');
+    definition_text:css('font-weight', 'bold')
     definition_text:wikitext( definition );
     inner_box:node(definition_text);
     outer_box:node( inner_box );

@@ -4,7 +4,7 @@
 | Beschrijving = De eerste zet van de Barnes opening is '''f3'''
 | Orientatie = wit
 | Support = Help
-| Kleur = ,#345612,
+| Kleur = ,#68AC24<!--345612-->
 |
 8 |rd|nd|bd|qd|kd|bd|nd|rd|
 7 |pd|pd|pd|pd|pd|pd|pd|pd|

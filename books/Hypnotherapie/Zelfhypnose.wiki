@@ -12,4 +12,9 @@ Het internet biedt een schat aan bronnen voor diegenen die geïnteresseerd zijn 
 
 Bij het kiezen van online begeleiding is het nuttig om te zoeken naar programma's die interactieve elementen bevatten, zoals live sessies, vragen en antwoorden, en gemeenschapsforums. Deze elementen kunnen de leerervaring verrijken en bieden mogelijkheden voor feedback en ondersteuning van zowel professionals als mede-cursisten. Bovendien kunnen sommige programma's gepersonaliseerde begeleiding bieden, aangepast aan de individuele behoeften en doelen van de gebruiker.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; MeTherapy ; https://www.metherapy.nl/ ; MeTherapy ; Website van een praktijk voor psychosociale begeleiding en hypnotherapie.
+ | website ; Hypnose ; https://www.nccih.nih.gov/health/hypnosis ; NCCIH ; Engelstalig overzicht van onderzoek naar hypnose en aandachtspunten bij gebruik.
+ | website ; Beter ontspannen ; https://www.thuisarts.nl/stress/ik-wil-me-beter-kunnen-ontspannen ; Thuisarts ; Informatie over ontspanning en oefeningen bij spanning en stress.
+}}

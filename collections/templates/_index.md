@@ -1,16 +1,14 @@
-# Leerpret-bronnen
+# templates
 
-Exacte lokale mirror van de opgegeven Wikibooks-pagina's.
+Opgehaald: 2026-11-29T05:11:48.719930+00:00
 
-Bronlijst: D:\repos\Leerpret\wikibooks\scratch\failed_templates.txt
+Status bij afwijkingen: zie de [vergelijking van online en lokale versies](../../reports/wikibooks-online-conflicten-2026-11-29/README.md).
 
-Opgehaald: 2026-04-27T09:01:21.0303467Z
-
-## Pagina's
+## Pagina’s
 
 - [Sjabloon:Bronnen](Sjabloon_Bronnen/_index.wiki)
 - [Sjabloon:Fase](Sjabloon_Fase/_index.wiki)
-- [Sjabloon:Onderwijsprofessional/Lemma](Sjabloon_Onderwijsprofessional/Lemma.wiki)
-- [Sjabloon:Onderwijsprofessional/Artikel](Sjabloon_Onderwijsprofessional/Artikel.wiki)
-- [Sjabloon:Ondernemend leren/Bron](Sjabloon_Ondernemend leren/Bron.wiki)
+- [Sjabloon:Onderwijsprofessional/Lemma](Sjabloon_Onderwijsprofessional/Lemma.wiki) — niet aangetroffen op Wikibooks
+- [Sjabloon:Onderwijsprofessional/Artikel](Sjabloon_Onderwijsprofessional/Artikel.wiki) — niet aangetroffen op Wikibooks
+- [Sjabloon:Ondernemend leren/Bron](Sjabloon_Ondernemend%20leren/Bron.wiki)
 - [Sjabloon:Links](Sjabloon_Links/_index.wiki)

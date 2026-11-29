@@ -333,3 +333,18 @@ Zelf leren/Zelfontdekking
 Zelf leren/Zelfregie
 Zelf leren/Zelfzorg
 Zelftherapie
+Leerdoel
+Leerdoel/Inleiding
+Leerdoel/Begrippen
+Leerdoel/Formuleren
+Leerdoel/Dimensies
+Leerdoel/Leerwegen
+Leerdoel/Feedback en beoordeling
+Leerdoel/Praktijk
+Leerstijl/Inleiding
+Leerstijl/Begrippen
+Leerstijl/Modellen
+Leerstijl/Leerstrategieën
+Leerstijl/Leercontext
+Leerstijl/Onderzoek
+Leerstijl/Praktijk

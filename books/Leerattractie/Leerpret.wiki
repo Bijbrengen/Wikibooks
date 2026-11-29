@@ -18,4 +18,8 @@ Een leerpretattractie is niet zomaar een dagje uit, maar een betoverende mix van
 
 Leren voelt bij leerpret niet als een last of verplichting, maar als een avontuur dat nieuwsgierigheid voedt en levenshouding vormt.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerpretpark ; https://www.leerpretpark.nl/ ; Leerpretpark ; Projectwebsite over leeromgevingen, leerpret en de Leerpret Engine.
+ | website ; Leren door spel ; https://www.unicef.org/uganda/key-practice-play-and-communication-children ; UNICEF ; Informatie over spel en communicatie bij de ontwikkeling van jonge kinderen.
+}}

@@ -1,4 +1,4 @@
-﻿local description = {};
+local description = {};
 
 function description.main( call )
    local frame = call.frame;
@@ -15,11 +15,12 @@ function description.box( description, color )
 	        ['margin-bottom'] = '32px'
 	    })
 	
-	local description_text = mw.html.create('i')
+	local description_text = mw.html.create('div')
 	description_text
 	    :wikitext(description)
 	    :css({
-	        ['color'] = color
+	        ['color'] = color,
+	        ['font-style'] = 'italic'
 	    })
 	
 	description_box:node(description_text)

@@ -11,3 +11,4 @@
 | Collectie = Onderwijs
 | Onderdeel = Fenomeno&shy;logisch&shy; onderwijs, Object&shy;georiënteerd &shy;onderwijs
 }}
+[[Categorie:Onderwijs]]

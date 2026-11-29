@@ -1,12 +1,12 @@
 {{Opmaak}}
 == Variantie ==
 === Ambitieniveau ===
-[[File:Ondernemend Leren Variantie.png|thumb|Variantie in implementatie van ondernemend leren]]
+[[Bestand:Ondernemend Leren Variantie.png|thumb|Variantie in implementatie van ondernemend leren]]
 De school kan ervoor kiezen om een geringe mate van ondernemend leren toe te staan aan relatief klein aantal studenten. Bijvoorbeeld het aanbieden van keuzemodule die onder de noemer ondernemend leren worden aangeboden, zoals bijvoorbeeld bij StartUp4kids of IBS het geval is. Dit kan ook voor een groter aantal leerlingen verplicht wordt gesteld als onderdeel van het curriculum, zoals bijvoorbeeld het project Jong Ondernemen. 
 
 Codeniacs of LEARN-games zijn voorbeelden waarbij voor de ondernemende leerlingen een hoge mate van ondernemend leren mogelijk is, terwijl andere leerlingen een bij de leerling passende mate van ondernemend leren wordt ingevoerd. Als de school voor alle leerlingen ondernemend leren invoert, dan spreken we van een ondernemende school zoals bijvoorbeeld de Scholen voor Ondernemend Leren (SOL). 
 
-Voorbeelden van een hoge mate van ondernemend voor alle leerlingen, omdat het bij de doelgroep van de school past, kan men vinden bij het Leerparadijs of het Niet-School-Welgeleerd initiatief. De school die ervoor kiest om deze zeer hoge mate van ondernemend leren voor een relatief klein aantal studenten als passend onderwijs aan te bieden, zoals bij de LOLmakers bijvoorbeeld, kan dit doen als schoolafdeling zoals bij het [[w:Entreprenasium|Entreprenasium]] het geval is.
+Voorbeelden van een hoge mate van ondernemend voor alle leerlingen, omdat het bij de doelgroep van de school past, kan men vinden bij het Leerparadijs of het Niet-School-Welgeleerd initiatief. De school die ervoor kiest om deze zeer hoge mate van ondernemend leren voor een relatief klein aantal studenten als passend onderwijs aan te bieden, zoals bij de LOLmakers bijvoorbeeld, kan dit doen als schoolafdeling zoals bij het {{Wp|Entreprenasium|Entreprenasium}} het geval is.
 
 === Maatwerk ===
 Het implementeren van ondernemend leren hoeft niet alles of niets te zijn. Een school kan ook besluiten om alleen bepaalde projecten of lessen te implementeren, om sommige modules te verzorgen, mee te doen met evenementen, meetups of om masterclasses aan te bieden. 
@@ -23,7 +23,7 @@ Tussen de leren ondernemen variant en de ondernemend leren variant zit een duide
 === Kenmerken ===
 De kenmerken van een school die ondernemend onderwijs succesvol zal invoeren, zijn
 * Het eigenaarschap van het leren mag bij de lerende liggen
-* De lerende mag alternatieve [[w:leerproces|leerwegen]] bewandelen om [[Leren leren/Doel|leerdoelen]] te halen. 
+* De lerende mag alternatieve {{Wp|leerproces|leerwegen}} bewandelen om [[Leren leren/Opbrengst|leerdoelen]] te halen. 
 * Voorop staat passie, niet talent.
 * Schoolleiders, docenten stellen zich niet boven de lerende maar ernaast.
 
@@ -64,14 +64,14 @@ Er is in Europees verband geen algemene set van ondernemende leerdoelen opgestel
 Bepaalde talenten kunnen positief bijdragen aan het verwerven van vaardigheden, kennis en houding (competenties). Voor de mogelijke selectie van ondernemende leerlingen op basis van een persoonlijk profiel kan een ingangsniveautest nuttig zijn. Daaropvolgend zullen de ontwikkeling van deze competenties gedurende het leerproces dienen te worden gemonitord zodat de leerling effectief feedback ontvangt. Na afloop dient de school over de kwaliteit van het onderwijs verantwoording af te leggen door de leerling te toetsen. Deze toetsen zijn door de individuele leerpaden eveneens individueel. Dat vraagt doelen die SMART zijn geformuleerd voor elke individuele leerling, die los van de verschillen in inhoud ook nog eens kunnen verschillen in de wijze van bewijsvoering. 
 
 === Portfolio ===
-Naarmate de lerende meer zelf het [[w:leerproces|leerproces]] en [[w:leerdoel|leerdoelen]] bepaalt, bestaande schoolvakken meer aansluiten bij het ondernemend gedrag, past een [[w:portfolio|portfolio]] daarom beter als vastlegging en monitoring van de ontwikkeling van de lerende. De school zal eisen stellen aan de minimale leerdoelen die door het portfolio worden aangetoond. Het leren van ondernemerschap en het leren ondernemend te leren zal daarin een vaste plek hebben. Het is afhankelijk van de implementatie (zie variantie) waar het accent zal liggen. Een eventueel diploma dat daaruit volgt, zal een optelsom zijn van het ‘gewone’ diploma - dat is behaald op basis van de reguliere toetsing - en het portfolio.
+Naarmate de lerende meer zelf het {{Wp|leerproces|leerproces}} en {{Wp|leerdoel|leerdoelen}} bepaalt, bestaande schoolvakken meer aansluiten bij het ondernemend gedrag, past een {{Wp|portfolio|portfolio}} daarom beter als vastlegging en monitoring van de ontwikkeling van de lerende. De school zal eisen stellen aan de minimale leerdoelen die door het portfolio worden aangetoond. Het leren van ondernemerschap en het leren ondernemend te leren zal daarin een vaste plek hebben. Het is afhankelijk van de implementatie (zie variantie) waar het accent zal liggen. Een eventueel diploma dat daaruit volgt, zal een optelsom zijn van het ‘gewone’ diploma - dat is behaald op basis van de reguliere toetsing - en het portfolio.
 
 === Affectie ===
 Emotionele gebeurtenissen spelen een cruciale rol in hoe ondernemende mensen leren. Ze geven betekenis aan de leerervaringen. Hoewel niet erg gebruikelijk in het reguliere onderwijs, is het dus bij ondernemend leren van belang deze affectieve leerdoelen te expliciteren. Door regelmatig de lerende laten reflecteren kan men de ontwikkeling van die affectieve leerdoelen monitoren en met feedback ondersteunen.
 
 == Bronnen ==
 === Referenties ===
-{{references}}
+{{References}}
 
 === Links ===
 * [https://20-80learning.nl/ IBS] (20-80-learning)
@@ -85,4 +85,8 @@ Emotionele gebeurtenissen spelen een cruciale rol in hoe ondernemende mensen ler
 * [https://www.ondernemendleren.org/ SOL]
 * [https://www.startup4kids.nl/ StartUp4kids]
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Entreprenasium ; https://www.bijbrengen.nl/entreprenasium/ ; Stichting Bijbrengen ; Projectpagina over ondernemend leren en het Entreprenasium.
+ | website ; EntreComp ; https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/entrecomp-entrepreneurship-competence-framework_en ; Europese Commissie ; Europees referentiekader voor ondernemende competenties.
+}}

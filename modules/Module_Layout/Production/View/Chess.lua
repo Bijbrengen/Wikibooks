@@ -12,11 +12,10 @@ function chess.wrapper( call )
     wrapper_chessboard:css( { float  = 'left', clear = 'left', margin = '0.5em 1em 0.5em 0' } )
         :css( 'text-align', 'center' );	
 	if call.definition then  
-        local boldText = mw.html.create('div')
-            :css('font-weight', 'bold')
+        local boldText = mw.html.create('b')
             :wikitext( call.definition )
-		wrapper_chessboard:node( boldText );
-	end
+		wrapper_chessboard:wikitext( tostring( boldText ) );
+	end;
     wrapper_chessboard:node( chess.board( call ) );
     local clearDiv = mw.html.create('div')
         :css('clear', 'left');
@@ -92,17 +91,16 @@ function chess.rank( number, ranksquares, letters, call )
     if not ( ranksquares and ranksquares.a and ranksquares.b and ranksquares.c and ranksquares.d and ranksquares.e and ranksquares.f and ranksquares.g and ranksquares.h ) then
         ranksquares =  call.content.CHESS.RANK;
     end
-	local ranknumber = mw.html.create('td');
-    ranknumber:css('background-color', 'white');
-    ranknumber:css('color', 'black');
-    ranknumber:css('text-align', 'center');
-    ranknumber:wikitext( number );
     local rank = mw.html.create( 'tr' );
     rank:css( 'vertical-align', 'middle' );
-    rank:node( ranknumber );
-    -- Tthe type function is used to check if the variable is a table.
-    -- The #var expression is used to check the length of the table, which should be 8. 
-    -- The next function is used to check if there are any named parameters in the table, and should return nil if there are none.
+    
+    local ranknumber_left = mw.html.create('td')
+        :css('background-color', 'white')
+        :css('color', 'black')
+        :css('text-align', 'center')
+        :wikitext( number );
+    rank:node( ranknumber_left );
+
     for file, letter in ipairs( letters ) do
         rank:node( chess.square(  letter .. tostring( number ), ranksquares[ letter ], call ) );
     end

@@ -811,4 +811,8 @@ Het onderwijs wordt door de entreprenasiast benaderd vanuit een objectgeoriënte
 
 De ervaren entreprenasiast binnen het entreprenasium heeft dus de verantwoordelijkheid om de onderwijservaring te verrijken met digitale middelen en methoden, waardoor leerlingen niet alleen kennis vergaren, maar ook leren te leren in een wereld waarin technologie een steeds grotere rol speelt.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Entreprenasium ; https://www.bijbrengen.nl/entreprenasium/ ; Stichting Bijbrengen ; Projectpagina over ondernemend leren en het Entreprenasium.
+ | website ; EntreComp ; https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/entrecomp-entrepreneurship-competence-framework_en ; Europese Commissie ; Europees referentiekader voor ondernemende competenties.
+}}

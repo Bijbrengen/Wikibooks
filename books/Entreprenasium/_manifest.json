@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Entreprenasium",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Entreprenasium",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 9,
   "pages": [
     {
@@ -49,13 +49,13 @@
       "file": "Inleiding.wiki",
       "pageid": 43120,
       "contentmodel": "wikitext",
-      "revid": 424414,
-      "parentid": 424234,
-      "timestamp": "2026-04-26T17:53:16Z",
+      "revid": 434302,
+      "parentid": 424414,
+      "timestamp": "2026-11-29T05:46:43Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "210002ce301cde1e97c174597136c0869f654ecd",
-      "bytes": 50996
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "594a56cb6e59418724f7a4af52163ae82c730539",
+      "bytes": 51410
     },
     {
       "title": "Entreprenasium/Middenbouw",
@@ -88,26 +88,26 @@
       "file": "Projecten.wiki",
       "pageid": 43121,
       "contentmodel": "wikitext",
-      "revid": 424417,
-      "parentid": 424237,
-      "timestamp": "2026-04-26T17:53:34Z",
+      "revid": 434303,
+      "parentid": 424417,
+      "timestamp": "2026-11-29T05:46:50Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "f64ffeed973035ae2bb1ba6e6a0098f9cdcedfff",
-      "bytes": 93389
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "6a6c40b91e4dc001943626422a1c69f0ef6527d2",
+      "bytes": 93803
     },
     {
       "title": "Entreprenasium/Rollen",
       "file": "Rollen.wiki",
       "pageid": 43123,
       "contentmodel": "wikitext",
-      "revid": 424418,
-      "parentid": 424238,
-      "timestamp": "2026-04-26T17:53:40Z",
+      "revid": 434304,
+      "parentid": 424418,
+      "timestamp": "2026-11-29T05:46:58Z",
       "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "7ac9f382b3ae8e1c3ef9fd2d97dd666348882caa",
-      "bytes": 157800
+      "comment": "Aanvullende informatiebronnen bij dit hoofdstuk",
+      "sha1": "3c50f357cca7603933a4f777579c538aa41d757d",
+      "bytes": 158162
     },
     {
       "title": "Entreprenasium/Strategie",

@@ -20,7 +20,6 @@ Bij het omzetten van gewone tekst naar een formele taal kan logica als controle 
 == Onzekerheid ==
 Een taal kan onderscheid maken tussen gewenst, verwacht, waargenomen, onderbouwd en onbekend. Deze statussen mogen niet door een naam, gewicht of score stilzwijgend gelijk worden gemaakt. Een consistente theorie is bovendien geen bewijs dat haar aannamen over leren juist zijn.
 
-
 == Grondslagen ==
 Een leertaal berust op begripskeuzes en aannamen over het leren dat zij wil beschrijven. Het expliciteren van die aannamen maakt zichtbaar waarom een taalconstructie of regel bestaat. Het onderstaande redeneermodel kan worden gebruikt bij het ontwerpen en beoordelen van een taal voor [[Vrij leren|vrij leren]].
 
@@ -97,7 +96,7 @@ De uitgangspunten kunnen worden uitgewerkt in de volgende samenhangende onderwer
 
 === Uitgewerkte deelonderwerpen ===
 Voor een regelbibliotheek kunnen onder meer de volgende deelonderwerpen worden uitgewerkt:
-* [[Leren leren/Doel|leerdoelformulering]], vrijheidsgraden, consensusvalidatie en zelfbepaling;
+* [[Leren leren/Opbrengst|leerdoelformulering]], vrijheidsgraden, consensusvalidatie en zelfbepaling;
 * passende ontwikkelruimte, tijdelijke ondersteuning en constructieve omgang met fouten;
 * onderzoekende vragen, handelingsgericht maken en formatieve terugkoppeling;
 * [[Zelf leren/Zelfconstructie|gedeelde betekenisverlening]], deelbare kennisproducten en contextuele transfer;

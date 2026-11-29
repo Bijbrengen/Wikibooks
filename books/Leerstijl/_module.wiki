@@ -1,1 +1,13 @@
-#DOORVERWIJZING [[Leren_leren/Stijl]]
+{{Opmaak
+| Titel = Leerstijl
+| Object = Boek
+| Bron = Leerstijl boek logo.jpg
+| Definitie = Leerstijl is een verzamelnaam voor modellen en beschrijvingen van verschillen in manieren waarop mensen leren of willen leren.
+| Beschrijving = Dit boek onderzoekt leervoorkeuren, leerstrategieën en leerstijlmodellen, hun mogelijke gebruik en de grenzen van hun wetenschappelijke onderbouwing.
+| Formaat = html
+| Voortgang = 50
+| Support = Signaleer
+| Referentie = wikipedia
+| Collectie = Leren
+| Onderdeel = Inleiding, Begrippen, Modellen, Leerstrategieën, Leercontext, Onderzoek, Praktijk
+}}

@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Onderwijsprofessional",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Onderwijsprofessional",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 8,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 39832,
       "contentmodel": "wikitext",
-      "revid": 424687,
-      "parentid": 424120,
-      "timestamp": "2026-04-27T13:13:06Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "0ac19bec5ae62d9eb15b6b7d1de591be9378975d",
-      "bytes": 689
+      "revid": 433309,
+      "parentid": 424687,
+      "timestamp": "2026-11-19T13:19:54Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "edab98232daabdeaff50b94b9a22b70711ad00a0",
+      "bytes": 713
     },
     {
       "title": "Onderwijsprofessional/Algemeen",
@@ -88,26 +88,26 @@
       "file": "Onderwijzer.wiki",
       "pageid": 43385,
       "contentmodel": "wikitext",
-      "revid": 424744,
-      "parentid": 424733,
-      "timestamp": "2026-04-27T16:57:52Z",
-      "user": "BeeBringer",
+      "revid": 434289,
+      "parentid": 424744,
+      "timestamp": "2026-11-28T23:29:36Z",
+      "user": "Erik Baas",
       "comment": "",
-      "sha1": "19a999dcf4ab7620677b0873781a51cb7ba3f497",
-      "bytes": 45767
+      "sha1": "526e84704874bbc14994294ffbc806bb6de33901",
+      "bytes": 45887
     },
     {
       "title": "Onderwijsprofessional/Waarde",
       "file": "Waarde.wiki",
       "pageid": 43384,
       "contentmodel": "wikitext",
-      "revid": 424527,
-      "parentid": 424165,
-      "timestamp": "2026-04-26T18:04:09Z",
-      "user": "BeeBringer",
-      "comment": "Bot: Modernisering van voettekst en opschoning (Opmaak | Voettekst)",
-      "sha1": "30df9f6adf5f1fba74d5e7dda286e2e7a8a77a82",
-      "bytes": 15014
+      "revid": 434288,
+      "parentid": 424527,
+      "timestamp": "2026-11-28T23:29:35Z",
+      "user": "Erik Baas",
+      "comment": "",
+      "sha1": "7d74c21acc3968cb59178ac60743f8a85562987a",
+      "bytes": 15019
     }
   ]
 }

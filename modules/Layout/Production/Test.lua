@@ -1,12 +1,12 @@
-﻿local test = {};
+local test = {};
 local CFG      = require( "Module:Layout/Production/Configuration" );
 CFG.CONFIGURATION_TESTS = { "Include" };
-CFG.INTERFACE_TESTS     = { "Security" };
-CFG.LIBRARY_TESTS       = { "Array", "Color", "Pattern", "Text", "Timestamp" };
+CFG.INTERFACE_TESTS     = { "Flight", "Frisk", "Security" };
+CFG.LIBRARY_TESTS       = { "Array", "Box", "Calculator", "Color", "Markup", "Pattern", "Text", "Timestamp", "Validation" };
 CFG.MODEL_TESTS         = { "Call", "Convert" };
 CFG.OBJECT_TESTS        = { "Logo" };
 CFG.TESTED_BY           = "Tested by module [[Module:Layout/Production/Test/%s]].<br>\n";
-CFG.TOTAL_OK            = "[[File:OOjs UI icon check-constructive.svg|20px|alt=Yes|link=]] The were no errors in the <b>%s</b> tests.\n";
+CFG.TOTAL_OK            = "[[File:OOjs UI icon check-constructive.svg|20px|alt=Yes|link=]] There were no errors in the <b>%s</b> tests.\n";
 CFG.TOTAL_FAILED        = "[[File:OOjs UI icon close-ltr-destructive.svg|20px|link=|alt=]] The total errors are <b>%s</b> in <b>%s</b> tests.\n";
 CFG.TOTAL_TOTALS_OK     = "[[File:OOjs UI icon check-constructive.svg|20px|alt=Yes|link=]] All <b>%s</b> tests were succesfull!\n"
 CFG.TOTAL_TOTALS_FAILED = "[[File:OOjs UI icon close-ltr-destructive.svg|20px|link=|alt=]] Of all <b>%s</b> tests <b>%s</b> have failed!\n"

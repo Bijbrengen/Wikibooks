@@ -1,4 +1,4 @@
-﻿-- This view returns a Table of Contents
+-- This view returns a Table of Contents
 local toc = {};
 
 -- For now only a floating TOC is returned
@@ -75,7 +75,7 @@ function toc.element(number, text, caption, subelements, button, max_title_lines
 	    :css('background-color', '#eee')
         :css('color', 'black')
 	    :css('background-image', 'linear-gradient(#fff, #eee)')
-	    :css('border-bottom-color', mw.ustring.format('{{#IfEq: {{IsEven|%s}} | true | #040034 | #0B0080 }}', number))
+	    :css('border-bottom-color', (tonumber(number) % 2 == 0) and "#040034" or "#0B0080")
 	    :css('white-space', 'normal')
 	    :css('overflow', 'hidden')
 	    :css('text-overflow', 'ellipsis')

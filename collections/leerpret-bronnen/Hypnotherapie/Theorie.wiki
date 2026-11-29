@@ -61,4 +61,8 @@ De hypnotherapeut kan de volgende technieken inzetten ter ondersteuning van een 
 == Bronnen ==
 <references/>
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; MeTherapy ; https://www.metherapy.nl/ ; MeTherapy ; Website van een praktijk voor psychosociale begeleiding en hypnotherapie.
+ | website ; Hypnose ; https://www.nccih.nih.gov/health/hypnosis ; NCCIH ; Engelstalig overzicht van onderzoek naar hypnose en aandachtspunten bij gebruik.
+}}

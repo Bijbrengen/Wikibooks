@@ -141,8 +141,8 @@ Een handige techniek tijdens het ontwerpen is het maken van een kaart van de ken
 ===Student===
 De student is het lerende object. Hij/zij zal daarvoor leeractiviteiten moeten ontplooien. Welke rol of verantwoordelijkheid de docent hierin heeft is voor een groot deel een opvattingkwestie; van de docent zelf, van de student of de opleiding. Uit de informatieanalyse is al gebleken welke rol en verantwoordelijkheid de docent in uw leereenheid ten aanzien van de leeractiviteiten van de studenten op zich zal nemen. 
  
-===[[Leren leren/Doel|Leerdoelen]]===
-Om de gewenste leeractiviteiten te bepalen is het belangrijk terug te blikken op de soort kennis en vaardigheden die moeten worden aangeleerd (zoals blijkt uit de leerdoelen). Vervolgens kan de onderwijsontwerper kiezen of de vastgestelde vaardigheden vooral cognitief, metacognitief (denken over leren), motorisch, affectief of sociaal van aard zijn? Vanuit deze verkenning van kennis en vaardigheden kan de onderwijsontwerper uit een bak met twee soorten leeractiviteiten kiezen in zijn ontwerp; reproductief (oppervlakkig<ref name="FANCHAMPS">{{Citeer boek|Achternaam = Fanchamps, J. |Titel = ''Ergens goed in worden: Johan van der Sanden en zijn beroepsonderwijs''|Datum = 2006| Uitgever=Garant|ISBN=9044120727}}</ref>) of productief<ref name="HAENEN">{{Citeer boek|Achternaam = Haenen, P.P.|Titel=''De vorming van wetenschappelijke begrippen: Davydov op de basisschool''|Datum =1986 | Uitgever = Pedagogische Studiën| URL = https://igitur-archive.library.uu.nl/ivlos/2008-1015-200753/UUindex.html}}</ref>.
+===[[Leren leren/Opbrengst|Leerdoelen]]===
+Om de gewenste leeractiviteiten te bepalen is het belangrijk terug te blikken op de soort kennis en vaardigheden die moeten worden aangeleerd (zoals blijkt uit de leerdoelen). Vervolgens kan de onderwijsontwerper kiezen of de vastgestelde vaardigheden vooral cognitief, metacognitief (denken over leren), motorisch, affectief of sociaal van aard zijn? Vanuit deze verkenning van kennis en vaardigheden kan de onderwijsontwerper uit een bak met twee soorten leeractiviteiten kiezen in zijn ontwerp; reproductief (oppervlakkig&nbsp;<ref name="FANCHAMPS">{{Citeer boek|Achternaam = Fanchamps, J. |Titel = ''Ergens goed in worden: Johan van der Sanden en zijn beroepsonderwijs''|Datum = 2006| Uitgever=Garant|ISBN=9044120727}}</ref>) of productief&nbsp;<ref name="HAENEN">{{Citeer boek|Achternaam = Haenen, P.P.|Titel=''De vorming van wetenschappelijke begrippen: Davydov op de basisschool''|Datum =1986 | Uitgever = Pedagogische Studiën| URL = https://igitur-archive.library.uu.nl/ivlos/2008-1015-200753/UUindex.html}}</ref>.
 
 ===Werkvormen===
 De onderwijsontwerper kan niet simpelweg een opsomming van de gewenste leeractiviteiten maken. Hij dient deze zodanig te organiseren dat duidelijk is hoe ze samenwerken aan een gesteld leerdoel? Daartoe dient de onderwijsontwerper aan te geven welke didactische werkvormen leiden tot welke leeractiviteiten. De leeractiviteiten doen immers de studenten. De docent kan deze alleen aanzetten door het gebruik van didactische werkvormen. De onderwijsontwerper moet deze werkvormen bedenken en beschrijven in relatie met het leerdoel, onderwerp en leeractiviteiten.
@@ -198,7 +198,6 @@ Waar allerlei veranderingstrajecten in het onderwijs er op gericht zijn leerling
 Een onderwijsarchitect is dan ook, in keukentermen, geen recept met vaste ingrediënten en hoeveelheden, maar maakt het mogelijk om ieder gerecht af te stemmen op de smaak van de “eter”, de onderwijsgevende.
 
 ==Voorbeeld==
-
 ===Uitgangssituatie===
 Een docent bij de rechtenfaculteit geeft (onder andere) het vak ''financieel-juridisch adviseren''. Dit vak heeft een eerste- en tweedejaarsvariant. De studenten dienen hierbij kennis op te doen om een goed onderbouwd financieel bedrijfsadvies te kunnen geven. Kennis ziet de docent hierbij als (essentieel) gereedschap, de studenten dienen reflectief met de kennis om te kunnen gaan en zo hun eigen prestaties steeds verder te verbeteren. Dit vak is naar zijn mening namelijk bedoeld als rechtstreekse voorbereiding op hun latere beroepsuitoefening!
 
@@ -240,18 +239,14 @@ Ook het bestuur kan zich in deze analyse vinden. Het herontwerp mag dus verder g
 
 ===Ontwerp===
 Het hele systeem van dit vak wordt in feite omgegooid. In plaats van dat de docenten bepalen hoe de studenten moeten leren, is het nu de bedoeling dat de studenten daar zelf over gaan nadenken. En dat niet alleen: ze moeten er ook op reflecteren, want dat maakt onderdeel uit van hun beoordeling.
-
 * '''De opzet''':
 : Gedurende het vak moeten de studenten, in groepjes van 4 tot 6 mensen, toewerken naar de eindopdracht. Daarvoor moeten ze een projectdefinitie bedenken en een projectplan opzetten. Dit kunnen ze doen op basis van een werkelijke casus uit het bedrijfsleven, die ze ook zelf moeten zien te krijgen. Hoe diepgaand dat project moet zijn dienen ze zelf te bedenken; het projectplan wordt een soort portfolio waarmee ze zelf moeten kunnen aantonen dat ze zowel  individueel als met de groep aan de – vooraf door de docent helder gestelde – leerdoelen voldoen.
-
 * '''Kennis is gereedschap...'''
 :... en zo wordt het ook toegepast. Net zoals men eerst het theorie-examen voor het rijbewijs moet hebben behaald alvorens te mogen afrijden, moeten de studenten eerst aantonen over voldoende kennis te beschikken voordat ze überhaupt een projectplan mogen indienen. Dit kan, gezien de eerder genoemde geschiktheid van het boek door zelfstudie, plaatsvinden zonder te veel tussenkomst van de docent. Op de elektronische leeromgeving wordt een flink gevulde databank met vragen over de theorie geplaatst; studenten kunnen hier mee oefenen als ze dat vooraf willen, en dienen hier uiteindelijk een soort toets af te leggen.
 :Daarnaast zou het een goed idee kunnen zijn de verwerking van de stof verder te stimuleren door van de groepjes studenten te eisen dat ze zelf een vooraf gesteld minimaal aantal innovatieve multiple-choicevragen (inclusief antwoordmodel) per studieonderdeel moeten formuleren die nog niet eerder zijn gesteld door de docent of door andere studenten (wie het eerst komt wie het eerst maalt). De docent beoordeelt de vragen (zie hieronder).
-
 * '''Feedback onderling door studenten'''
 : De studenten dienen er zelf voor te zorgen dat de rollen en taken binnen het project zodanig verdeeld worden dat iedere student alles een keer gedaan heeft. Zodoende kan ieder individu ook de gestelde leerdoelen behalen en dat onderbouwen. Bij tussentijdse (concept-)projectplannen en vragen dienen de groepjes eerst onderling feedback of antwoorden te zoeken; pas wanneer dat (aantoonbaar) niet is gelukt dan kan de docent benaderd worden. De docent zal zijn steun in zo'n geval vooral baseren in het aanreiken van hints hoe men elkaar beter kan helpen, en dient ervoor te waken dat hij niet de oplossingen zelf aandraagt, tenzij het echt niet anders meer kan. Indien nodig zal de docent de beschikbare leermiddelen aanpassen of er aanvullingen op geven.
 : De groepjes moeten elke twee weken een voortgangsevaluatie van hun project schrijven, als was het aan een opdrachtgever. Tussentijds beoordelen de groepjes deze evaluaties van elkaar en geven onderbouwde feedback. Dit wordt dan ook door de docent gelezen.
-
 * '''De rol van de docent'''
 : In een paar startcolleges geeft de docent uitleg over hoe je een projectdefinitie opstelt, hoe je dat onderbouwt, hoe je bewijsmiddelen verzamelt en aan welke eisen dit allemaal moet voldoen. Ook de verschillende rollen van de deelnemers binnen een project worden toegelicht. De lesvoorbereiding voor de eerste vier weken kan op deze manier teruggebracht worden van 8 naar 3 uur.
 : De docent hoeft wat betreft de voorbereiding qua kennisniveau alleen de elektronische resultaten van de toets te verzamelen.
@@ -279,4 +274,8 @@ Te ondernemen acties zijn volgens de onderwijsarchitect:
 Een advies van de onderwijsarchitect in zijn algemeenheid: 
 :De eerste weken moet er rekening mee worden gehouden dat er echt geïnvesteerd moet worden in het drastisch ombuigen van de oude manier van leren binnen dit vak. Men dient te beseffen dat andere vakken nog wèl zo werken wat betreft de houding van student en docent. De docent heeft in het begin reflectietijd nodig om over de benodigde houdingsveranderingen na te denken en te vertalen in concrete onderwijsactiviteiten.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Onderwijsarchitect ; https://www.onderwijsarchitect.nl/ ; Onderwijsarchitect ; Website over begeleiding bij onderwijsontwerp en professionalisering.
+ | website ; Stap voor stap op weg naar zelfregulatie ; https://www.onderwijskennis.nl/kennisbank/stap-voor-stap-op-weg-naar-zelfregulatie ; Onderwijskennis ; Artikel over de ontwikkeling van zelfregulatie en leerstrategieën.
+}}

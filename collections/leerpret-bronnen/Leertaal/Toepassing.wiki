@@ -19,7 +19,6 @@ Beschrijvingen kunnen helpen om aannamen te bespreken en voorbeelden te delen. Z
 == Grenzen ==
 Domeindekking is de vraag of relevante leersituaties beschrijfbaar zijn. Zij volgt niet uit Turing-volledigheid en betekent evenmin dat ieder onderwijsmodel automatisch in vrij leren kan worden veranderd. Zowel de beschrijving als het aanbod en de werkelijke keuzevrijheid vragen beoordeling.
 
-
 == Leerproces ==
 Een '''leerproces''' kan worden beschreven als een toetsbare bewering over de samenhang tussen wat een lerende heeft gedaan, nu duurzaam kan en wil kunnen. Dezelfde [[Leertaal/Definitie#Leeruitspraak|leeruitspraken]] worden daarbij in drie betekenissen gebruikt.
 
@@ -42,7 +41,7 @@ Impact is de onderbouwde duurzame bekwaamheid op het beschouwde moment. Herhaald
 Een resultaat wordt niet vanzelf impact. Een score, aanwezigheid of afgeronde opdracht bewijst geen blijvende verandering. Ook transfer naar een andere situatie vraagt onderbouwing: iets kunnen met een modelpers is niet hetzelfde als zelfstandig met iedere drukpers kunnen werken.
 
 === Doel ===
-Een doel is beoogde impact. De lerende wil bijvoorbeeld ook andere drukfouten kunnen onderzoeken. ''Drie opdrachten maken'' benoemt een uitvoering; ''een badge behalen'' een beloning. Beide kunnen bij een route horen, maar zijn nog geen precieze beschrijving van de gewenste bekwaamheid. Zie [[Leren leren/Doel|leerdoelen]] en [[Zelf leren/Zelfkeuze|zelfkeuze]].
+Een doel is beoogde impact. De lerende wil bijvoorbeeld ook andere drukfouten kunnen onderzoeken. ''Drie opdrachten maken'' benoemt een uitvoering; ''een badge behalen'' een beloning. Beide kunnen bij een route horen, maar zijn nog geen precieze beschrijving van de gewenste bekwaamheid. Zie [[Leren leren/Opbrengst|leerdoelen]] en [[Zelf leren/Zelfkeuze|zelfkeuze]].
 
 === Samenhang ===
 Een procesbewering kan worden gelezen als:

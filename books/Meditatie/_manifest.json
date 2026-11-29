@@ -2,7 +2,7 @@
   "source": "https://nl.wikibooks.org/wiki/Meditatie",
   "api": "https://nl.wikibooks.org/w/api.php",
   "title": "Meditatie",
-  "fetched_at_utc": "2026-11-09T18:38:16.483522+00:00",
+  "fetched_at_utc": "2026-11-29T05:20:22.825495+00:00",
   "page_count": 9,
   "pages": [
     {
@@ -10,13 +10,13 @@
       "file": "_module.wiki",
       "pageid": 43363,
       "contentmodel": "wikitext",
-      "revid": 424678,
-      "parentid": 424029,
-      "timestamp": "2026-04-27T13:10:50Z",
-      "user": "BeeBringer",
-      "comment": "",
-      "sha1": "73c69357e23cac41abba3672ceb7e03d088c4540",
-      "bytes": 1328
+      "revid": 432355,
+      "parentid": 424678,
+      "timestamp": "2026-11-10T11:40:31Z",
+      "user": "JopkeB",
+      "comment": "Categorie toegevoegd",
+      "sha1": "d532f51ef3a0e1ca9011eea8bcd890ef95c85399",
+      "bytes": 1355
     },
     {
       "title": "Meditatie/Acceptatie",

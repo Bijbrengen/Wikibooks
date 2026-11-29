@@ -25,6 +25,7 @@
 *[[Ontwerpend leren]]
 *[[Passend leren]]
 *[[Speels leren]]
+*[[Toetsenbank]] {{F1|Datum=30 september 2006}} 
 *[[Van Idee tot Publicatie]]
 *[[Verhalend leren]]
 *[[Vrij leren]]
@@ -32,4 +33,5 @@
 }}
 {{Navigatie boekenplanken}}
 
-[[Categorie:Boekenplank| ]]
+[[Categorie:Onderwijs| ]]
+[[Categorie:Boekenplank|{{Substr|{{PAGENAME}}|{{#Expr:{{Instr|{{PAGENAME}}|:}}+1}}}}]]

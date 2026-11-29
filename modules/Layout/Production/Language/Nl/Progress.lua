@@ -1,4 +1,4 @@
-﻿local PROGRESS = {};
+local PROGRESS = {};
 
 PROGRESS.NAME         = "Voortgang";
 PROGRESS.DEVELOPMENT  = "";

@@ -46,4 +46,8 @@ Om deze benadering zo concreet en gestructureerd mogelijk te houden, werd er gew
 
 Het Leerparadijs erkende dat het ontwerpen van een unieke leerervaring voor elke student vanuit een begeleidingsperspectief een onrealistische inspanning was. In plaats daarvan lag de oplossing in het trainen van studenten om hun eigen op maat gemaakte onderwijservaring te ontwerpen en hen te begeleiden bij het nemen van de leiding in de uitvoering ervan.
 
-{{Opmaak | Voettekst}}
+{{Opmaak
+ | Voettekst
+ | website ; Leerparadijs ; https://www.bijbrengen.nl/leerparadijs/ ; Stichting Bijbrengen ; Projectpagina over het onderwijsconcept Leerparadijs.
+ | website ; Passend onderwijs ; https://www.rijksoverheid.nl/themas/onderwijs/passend-onderwijs/verantwoordelijkheid-scholen-passend-onderwijs ; Rijksoverheid ; Informatie over ondersteuning van leerlingen en verantwoordelijkheden van scholen.
+}}

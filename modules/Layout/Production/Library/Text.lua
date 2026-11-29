@@ -8,16 +8,11 @@ end
 	
 function text.split( str, trim )
 	if not text.valid( str ) then return {}; end
-    local result = {};
-    for substring in string.gmatch( str, "[^,]+" ) do
-    	if trim then substring = text.trim( substring ); end
-        table.insert( result, substring );
-    end
-    if str:sub(1,1) == "," then
-        table.insert( result, 1, "" );
-    end
-    if str:sub(-1) == "," then
-        table.insert( result, "" );
+    local result = mw.text.split( str, "," );
+    for i, substring in ipairs( result ) do
+        if trim then
+            result[i] = text.trim( substring );
+        end
     end
     return result;
 end
