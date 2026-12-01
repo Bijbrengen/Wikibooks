@@ -1,0 +1,15 @@
+{{Opmaak}}
+Het woord '''modelleren''' heeft in het Nederlands meerdere betekenissen. In de beeldende kunst gaat het om {{Wp|Modelleren|boetseren of ruimtelijk vormgeven}}, in de wiskunde en techniek om het maken van een {{Wp|Wiskundig model|model}} van de werkelijkheid. In de onderwijskunde en de psychologie staat modelleren voor het ''voordoen'' van gedrag, handelingen of denkstappen, zodat een ander daarvan kan leren. Dit boek gaat alleen over die laatste betekenis.
+
+In die betekenis ligt modelleren heel dicht bij [[model leren]]: leren door een rolmodel waar te nemen en na te doen. In de Engelstalige wetenschappelijke literatuur worden beide meestal met hetzelfde woord ''modeling'' aangeduid.<ref name="bandura">Bandura, A. (1977). ''Social Learning Theory''. Englewood Cliffs: Prentice Hall.</ref> Het verschil zit vooral in het perspectief: wie doet wat?
+
+== Afbakening ==
+* '''Modelleren''': het model (een leraar, ouder, medeleerling, expert of video) doet voor en maakt zichtbaar wat anders verborgen blijft, zoals een handgreep of een denkstap.
+* '''[[Model leren]]''': de lerende kiest of krijgt een model, neemt waar, onthoudt, doet na en maakt het gedrag zich zo eigen.
+
+== Hanteren ==
+Modelleren zonder iemand die ervan leert heeft geen doel, en [[model leren]] kan niet zonder model. Daarom worden de begrippen op Wikibooks als gelijkwaardig gehanteerd. Het hoofdstuk [[Modelleren/Verschil|Verschil]] beschrijft de nuance, het hoofdstuk [[Modelleren/Overeenkomst|Overeenkomst]] waarom die nuance de twee niet scheidt. De uitwerking van de methode zelf staat in het boek [[Model leren]].
+
+<references />
+
+{{Opmaak | Voettekst}}

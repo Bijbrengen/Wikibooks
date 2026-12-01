@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Modelleren",
+    "file": "books/Modelleren/_module.wiki",
+    "summary": "Nieuw boek over het nuanceverschil tussen modelleren en model leren, met bronnen",
+    "baserevid": 0,
+    "sha256": "7f86a993178369e4551f63c836abb1dc05c5d32b9455fa26fbef303198c1d77e"
+  },
+  {
+    "title": "Modelleren/Inleiding",
+    "file": "books/Modelleren/Inleiding.wiki",
+    "summary": "Nieuw boek over het nuanceverschil tussen modelleren en model leren, met bronnen",
+    "baserevid": 0,
+    "sha256": "feb6674d0fb20316fa870aee887d455d0e9313cb8aed50bc4a0760ee80f694a9"
+  },
+  {
+    "title": "Modelleren/Verschil",
+    "file": "books/Modelleren/Verschil.wiki",
+    "summary": "Nieuw boek over het nuanceverschil tussen modelleren en model leren, met bronnen",
+    "baserevid": 0,
+    "sha256": "8959bf598c14ffa6f6151313cc0b65afb0624acf76c6511041aca67965066c22"
+  },
+  {
+    "title": "Modelleren/Overeenkomst",
+    "file": "books/Modelleren/Overeenkomst.wiki",
+    "summary": "Nieuw boek over het nuanceverschil tussen modelleren en model leren, met bronnen",
+    "baserevid": 0,
+    "sha256": "96bb3bd8882dac25873fa4d1f2b58c4bd23d01fc560eb749d8a132edfd525684"
+  }
+]

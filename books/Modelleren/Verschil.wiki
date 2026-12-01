@@ -1,0 +1,30 @@
+{{Opmaak}}
+Het verschil tussen '''modelleren''' en [[model leren]] is een verschil in perspectief. Modelleren beschrijft wat het model doet, model leren wat de lerende doet.
+
+== Perspectief ==
+Bandura beschreef leren door observatie als een proces met vier deelprocessen bij de waarnemer: aandacht, onthouden, uitvoeren en motivatie.<ref name="bandura">Bandura, A. (1977). ''Social Learning Theory''. Englewood Cliffs: Prentice Hall.</ref> In zijn werk heet het hele verschijnsel ''modeling''. Het model is de bron, de waarnemer is degene die leert. Wie '''modelleert''', probeert die vier processen mogelijk te maken: de aandacht richten, stappen benoemen zodat ze te onthouden zijn, en ruimte geven om te oefenen. Wie aan [[model leren]] doet, gebruikt die processen zelf om het gedrag van het model eigen te maken.
+
+== Didactiek ==
+In de onderwijskunde is modelleren vooral een handeling van de leraar. In het model van de ''cognitive apprenticeship'' is ''modeling'' de eerste stap: een expert voert een taak uit en verwoordt daarbij hardop de denkstappen, zodat lerenden zien hoe het proces verloopt. Daarna volgen begeleiding (''coaching''), tijdelijke ondersteuning (''scaffolding'') en het geleidelijk afbouwen van die hulp (''fading'').<ref>Collins, A., Brown, J. S. & Newman, S. E. (1989). Cognitive apprenticeship: Teaching the crafts of reading, writing, and mathematics. In L. B. Resnick (red.), ''Knowing, learning, and instruction'' (pp. 453–494). Hillsdale: Erlbaum.</ref> Ook in overzichten van effectieve instructie is het geven van modellen en uitgewerkte voorbeelden een terugkerend principe.<ref>Rosenshine, B. (2012). [https://www.aft.org/sites/default/files/periodicals/Rosenshine.pdf Principles of Instruction: Research-Based Strategies That All Teachers Should Know]. ''American Educator'' 36(1), 12–19, 39.</ref>
+
+Bij [[model leren]] ligt het initiatief juist bij de lerende. Die kiest een rolmodel, bestudeert het gedrag nauwkeurig en doet het na voordat er eigen keuzes worden gemaakt (zie [[Model leren/Methode]]). Zimmerman en Kitsantas beschrijven een vergelijkbare volgorde in de ontwikkeling van zelfregulatie: eerst observatie, dan nadoen (emulatie), dan zelfcontrole en ten slotte zelfregulatie.<ref>Zimmerman, B. J. & Kitsantas, A. (2002). [https://doi.org/10.1037/0022-0663.94.4.660 Acquiring writing revision and self-regulatory skill through observation and emulation]. ''Journal of Educational Psychology'' 94(4), 660–668.</ref>
+
+== Model ==
+Onderzoek laat zien dat de keuze van het model uitmaakt. Leerlingen leren soms meer van een medeleerling dan van een expert, vooral als dat model laat zien hoe het met moeite en fouten omgaat (een ''coping model'') in plaats van alles foutloos te doen (een ''mastery model'').<ref>Schunk, D. H. (1987). [https://doi.org/10.3102/00346543057002149 Peer models and children's behavioral change]. ''Review of Educational Research'' 57(2), 149–174.</ref> Ook het observeren van medeleerlingen bij een schrijftaak bleek invloed te hebben op hoe leerlingen hun eigen schrijfproces inrichtten.<ref>Braaksma, M. A. H., Rijlaarsdam, G., Van den Bergh, H. & Van Hout-Wolters, B. H. A. M. (2004). [https://dare.uva.nl/id/ff626b01-fa94-4858-be37-c621fcfad0d6 Observational learning and its effects on the orchestration of writing processes]. ''Cognition and Instruction'' 22(1), 1–36.</ref> Voor wie modelleert is dit een ontwerpvraag: welk model laat ik zien? Voor wie aan [[model leren]] doet is het een keuze: wie neem ik als voorbeeld?
+
+== Overzicht ==
+{| class="wikitable"
+!  !! Modelleren !! [[Model leren]]
+|-
+| Centraal || het model || de lerende
+|-
+| Kernhandeling || voordoen en zichtbaar maken || waarnemen, nadoen en eigen maken
+|-
+| Initiatief || meestal bij de leraar of het model || bij de lerende
+|-
+| Engelse term || ''modeling'', ''instructional modeling'' || ''observational learning'', ''imitation''
+|}
+
+<references />
+
+{{Opmaak | Voettekst}}

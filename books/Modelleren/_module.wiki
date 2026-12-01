@@ -1,6 +1,13 @@
-{{Dpintro}}
-
-* [[Boetseren]], vormgeven
-* [[Model leren]]
-
-{{Dp}}
+{{Opmaak
+| Titel = Modelleren
+| Object = Boek
+| Bron = Zo moeder zo dochter ladiesrun Rotterdam.jpg
+| Definitie = '''Modelleren''' is in het onderwijs het voordoen van gedrag, handelingen of denkstappen door een model, zodat een ander daarvan kan leren.<br>Wat de lerende daarbij doet, heet [[model leren]]. Beide begrippen beschrijven twee kanten van hetzelfde leerproces en worden daarom als gelijkwaardig gehanteerd.
+| Beschrijving = Dit boek beschrijft aan de hand van wetenschappelijk onderzoek het nuanceverschil tussen modelleren en [[model leren]].<br>Modelleren legt de nadruk op het model dat voordoet, model leren op de lerende die waarneemt en nadoet.<br>Voor de methode zelf verwijst dit boek naar [[Model leren]].
+| Formaat = html
+| Voortgang = 50
+| Support = Signaleer
+| Referentie = wikipedia:Model leren
+| Collectie = Leren
+| Onderdeel = Inleiding, Verschil, Overeenkomst
+}}

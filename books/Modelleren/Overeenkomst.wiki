@@ -1,0 +1,16 @@
+{{Opmaak}}
+Het [[Modelleren/Verschil|verschil]] tussen '''modelleren''' en [[model leren]] is een verschil in perspectief, niet in proces. Er is altijd een model en een waarnemer, en het leren gebeurt pas als die twee samenkomen.
+
+== Twee kanten ==
+Van Gog en Rummel laten zien dat onderzoek naar leren van voorbeelden (''example-based learning'') uit twee tradities komt. De sociaal-cognitieve traditie kijkt vooral naar leren van een levend of gefilmd model, de cognitieve traditie vooral naar leren van uitgewerkte voorbeelden. Zij brengen beide samen omdat ze in de kern hetzelfde verschijnsel bestuderen.<ref>Van Gog, T. & Rummel, N. (2010). [https://doi.org/10.1007/s10648-010-9134-7 Example-based learning: Integrating cognitive and social-cognitive research perspectives]. ''Educational Psychology Review'' 22(2), 155–174.</ref> Het Engelse ''modeling'' dekt in die literatuur zowel het voordoen als het leren ervan. Daarnaast werkt modelleren niet vanzelf: zonder aandacht, oefening en motivatie bij de lerende blijft het bij kijken.<ref>Bandura, A. (1977). ''Social Learning Theory''. Englewood Cliffs: Prentice Hall.</ref> Omgekeerd leidt [[model leren]] zonder goed model tot het overnemen van ongewenste gewoonten.
+
+== Hanteren ==
+Daarom worden modelleren en [[model leren]] op Wikibooks als gelijkwaardige begrippen gehanteerd. Bij het lezen kan de nuance helpen:
+* Gaat het over wat een leraar, ouder of expert voordoet, dan spreekt men eerder van '''modelleren'''.
+* Gaat het over hoe iemand zich door nadoen iets eigen maakt, dan spreekt men eerder van '''[[model leren]]'''.
+
+De uitwerking staat in het boek [[Model leren]], met hoofdstukken over de [[Model leren/Inleiding|inleiding]], de [[Model leren/Methode|methode]], [[Model leren/Reproductief|reproductief leren]] en [[Model leren/Vrijheid|vrijheid]].
+
+<references />
+
+{{Opmaak | Voettekst}}
